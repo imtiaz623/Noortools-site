@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Online Invoice Generator – Create &amp; Download PDF Invoices | NoorTools</title>
+<meta name="description" content="Create professional PDF invoices online for free. Add business and client details, itemised products or services, tax and discount, and download a printable invoice – no sign-up.">
+<link rel="canonical" href="https://your-domain.com/invoice-generator.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="Free Online Invoice Generator – Create &amp; Download PDF Invoices | NoorTools">
+<meta property="og:description" content="Create professional PDF invoices online for free. Add business and client details, itemised products or services, tax and discount, and download a printable invoice – no sign-up.">
+<meta property="og:url" content="https://your-domain.com/invoice-generator.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an account to create an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no registration. Fill in the form, download the PDF and you are done."}}, {"@type": "Question", "name": "Is my business and client information uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. The invoice is generated entirely in your browser. Only if you tick the \"remember\" box are your business details stored, and then only in your own browser."}}, {"@type": "Question", "name": "Can I add tax and discounts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each line has its own discount and tax percentage, and the totals section shows the combined discount, tax and grand total."}}, {"@type": "Question", "name": "Can I print the invoice?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the PDF, open it in any PDF viewer and print it, or attach it to an email."}}, {"@type": "Question", "name": "Why are some characters missing in my PDF?", "acceptedAnswer": {"@type": "Answer", "text": "The built-in PDF fonts support Latin characters. Names in scripts such as Arabic, Urdu or Chinese may not render, so write those parts in English letters for now."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Online Invoice & Bill Generator", "url": "https://your-domain.com/invoice-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Create professional PDF invoices online for free. Add business and client details, itemised products or services, tax and discount, and download a printable invoice – no sign-up."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html" aria-current="page">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › Invoice Generator</nav>
+    <h1>Online Invoice &amp; Bill Generator</h1>
+    <p>Build a professional invoice in minutes and download it as a clean PDF. Your business and client details never leave your device.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="inv-title">
+  <h2 id="inv-title" style="margin-top:0;color:var(--slate-dark)">Create your invoice</h2>
+  <p class="privacy-note">🔒 Your business and client details stay in your browser. The PDF is generated on your device – nothing is uploaded.</p>
+  <form id="inv-form" novalidate>
+    <div class="form-grid" style="align-items:start">
+      <fieldset style="margin:0">
+        <legend>From (your business)</legend>
+        <div class="field"><label for="b-name">Business / freelancer name *</label><input type="text" id="b-name" autocomplete="organization"></div>
+        <div class="field" style="margin-top:10px"><label for="b-addr">Address</label><textarea id="b-addr" style="min-height:70px" autocomplete="street-address"></textarea></div>
+        <div class="field" style="margin-top:10px"><label for="b-email">Email</label><input type="email" id="b-email" autocomplete="email"></div>
+        <div class="field" style="margin-top:10px"><label for="b-phone">Phone</label><input type="text" id="b-phone" autocomplete="tel"></div>
+        <div class="field" style="margin-top:10px"><label for="b-tax">Tax / registration ID <span class="hint">(optional)</span></label><input type="text" id="b-tax"></div>
+        <div class="field" style="margin-top:10px"><label for="inv-logo">Logo <span class="hint">(optional image)</span></label><input type="file" id="inv-logo" accept="image/png,image/jpeg,image/webp"></div>
+      </fieldset>
+      <fieldset style="margin:0">
+        <legend>Bill to (your client)</legend>
+        <div class="field"><label for="c-name">Client name *</label><input type="text" id="c-name"></div>
+        <div class="field" style="margin-top:10px"><label for="c-addr">Client address</label><textarea id="c-addr" style="min-height:70px"></textarea></div>
+        <div class="field" style="margin-top:10px"><label for="c-email">Client email</label><input type="email" id="c-email"></div>
+      </fieldset>
+      <fieldset style="margin:0">
+        <legend>Invoice details</legend>
+        <div class="field"><label for="inv-no">Invoice number</label><input type="text" id="inv-no"></div>
+        <div class="field" style="margin-top:10px"><label for="inv-date">Invoice date</label><input type="date" id="inv-date"></div>
+        <div class="field" style="margin-top:10px"><label for="inv-due">Due date</label><input type="date" id="inv-due"></div>
+        <div class="field" style="margin-top:10px"><label for="inv-cur">Currency</label>
+          <select id="inv-cur">
+            <option>PKR</option><option>USD</option><option>EUR</option><option>GBP</option><option>AED</option><option>SAR</option><option>INR</option><option>BDT</option>
+            <option>CAD</option><option>AUD</option><option>TRY</option><option>MYR</option><option>IDR</option><option>EGP</option><option>QAR</option><option>KWD</option><option>NGN</option><option>ZAR</option>
+          </select>
+        </div>
+      </fieldset>
+    </div>
+
+    <h3 style="margin:24px 0 6px;color:var(--slate-dark)">Items &amp; services</h3>
+    <div class="table-wrap">
+      <table class="invoice-items">
+        <thead><tr><th style="width:36%">Description</th><th>Qty</th><th>Rate</th><th>Disc %</th><th>Tax %</th><th style="text-align:right">Amount</th><th><span class="sr-only">Remove</span></th></tr></thead>
+        <tbody id="inv-body"></tbody>
+      </table>
+    </div>
+    <div class="btn-row"><button type="button" class="btn secondary small" id="inv-add">+ Add line</button></div>
+
+    <div class="totals" aria-live="polite">
+      <div><span>Subtotal</span><span id="t-sub">0.00</span></div>
+      <div><span>Discount</span><span id="t-disc">− 0.00</span></div>
+      <div><span>Tax</span><span id="t-tax">0.00</span></div>
+      <div class="grand"><span>Total</span><span id="t-total">0.00</span></div>
+    </div>
+
+    <div class="field" style="margin-top:20px"><label for="inv-notes">Notes &amp; payment terms <span class="hint">(bank details, thank-you message, late fees…)</span></label><textarea id="inv-notes"></textarea></div>
+    <label class="check" style="margin-top:12px"><input type="checkbox" id="inv-remember"> Remember my business details on this device (saved only in this browser)</label>
+
+    <div class="btn-row" style="margin-top:22px"><button class="btn" type="submit">Download PDF invoice</button></div>
+    <div id="inv-status" hidden></div>
+  </form>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About the online invoice and bill generator</h2>
+  <p>A clear invoice helps you get paid faster and shows clients that you are professional. This free generator is built for freelancers, shop owners, tutors, contractors and small businesses who need a tidy invoice right now without buying software or creating an account. You type in your details, add the products or services you sold, and the tool calculates the totals and creates a printable PDF on your own device.</p>
+
+  <h3>How to create an invoice in five steps</h3>
+  <ol>
+    <li>Fill in <strong>your business details</strong>: name, address, email, phone and an optional tax ID. You can also add a logo.</li>
+    <li>Enter the <strong>client's name and address</strong> so the bill is addressed correctly.</li>
+    <li>Set the <strong>invoice number, date, due date and currency</strong>. Sequential numbers such as INV-2026-001, INV-2026-002 make bookkeeping easier.</li>
+    <li>Add each <strong>line item</strong> with a description, quantity and rate. Use the discount and tax percentage columns when they apply; the line amount updates instantly.</li>
+    <li>Write any <strong>notes or payment terms</strong>, then press <strong>Download PDF invoice</strong>.</li>
+  </ol>
+
+  <h3>How the totals are calculated</h3>
+  <p>For every line the tool multiplies quantity by rate, subtracts the line discount percentage, and then adds tax on the discounted amount. For example, 4 hours at 2,500 with a 10% discount and 17% tax gives: 10,000 − 1,000 = 9,000, plus 1,530 tax, for a line total of 10,530. The subtotal, total discount, total tax and grand total are shown beneath the table and printed on the PDF.</p>
+
+  <h3>Invoice tips that help you get paid</h3>
+  <ul>
+    <li>State the payment terms clearly, such as "Payment due within 14 days", and include bank or wallet details in the notes.</li>
+    <li>Describe the work precisely. "Logo design – 3 concepts, 2 revisions" prevents disputes better than "Design work".</li>
+    <li>Keep a copy of every invoice you send and number them in order, which many tax authorities expect.</li>
+    <li>Check whether your country requires a tax registration number or specific wording for tax invoices, and add it in the tax ID and notes fields.</li>
+  </ul>
+
+  <h3>Privacy and limitations</h3>
+  <p>Your information is processed locally by your browser using the open-source jsPDF library. We never see your invoice, and clients' details are not uploaded anywhere. If you tick "Remember my business details", they are saved only in your own browser storage, and you can delete them by unticking the box or clearing site data. The PDF uses standard Latin fonts, so text in other scripts (such as Arabic or Urdu) may not display correctly; the tool does not store invoice history, so keep a copy of each PDF you download. This tool does not give tax or legal advice.</p>
+
+  <section class="faq" aria-labelledby="inv-faq">
+    <h2 id="inv-faq">Frequently asked questions</h2>
+    <details><summary>Do I need an account to create an invoice?</summary><p>No. There is no registration. Fill in the form, download the PDF and you are done.</p></details>
+    <details><summary>Is my business and client information uploaded?</summary><p>No. The invoice is generated entirely in your browser. Only if you tick the "remember" box are your business details stored, and then only in your own browser.</p></details>
+    <details><summary>Can I add tax and discounts?</summary><p>Yes. Each line has its own discount and tax percentage, and the totals section shows the combined discount, tax and grand total.</p></details>
+    <details><summary>Can I print the invoice?</summary><p>Yes. Download the PDF, open it in any PDF viewer and print it, or attach it to an email.</p></details>
+    <details><summary>Why are some characters missing in my PDF?</summary><p>The built-in PDF fonts support Latin characters. Names in scripts such as Arabic, Urdu or Chinese may not render, so write those parts in English letters for now.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js" defer></script>
+<script src="js/invoice.js" defer></script>
+</body>
+</html>

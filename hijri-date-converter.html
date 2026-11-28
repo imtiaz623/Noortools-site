@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hijri Date Converter – Today&#x27;s Islamic Date &amp; Gregorian Converter | NoorTools</title>
+<meta name="description" content="See today&#x27;s Hijri and Gregorian date and convert dates both ways between the Gregorian and Islamic (Umm al-Qura) calendars. Free, instant and works offline in your browser.">
+<link rel="canonical" href="https://your-domain.com/hijri-date-converter.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="Hijri Date Converter – Today&#x27;s Islamic Date &amp; Gregorian Converter | NoorTools">
+<meta property="og:description" content="See today&#x27;s Hijri and Gregorian date and convert dates both ways between the Gregorian and Islamic (Umm al-Qura) calendars. Free, instant and works offline in your browser.">
+<meta property="og:url" content="https://your-domain.com/hijri-date-converter.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is the Hijri date different from my local moon-sighting announcement?", "acceptedAnswer": {"@type": "Answer", "text": "The tool uses a pre-calculated astronomical calendar, while many communities start months by sighting the new moon. These can differ by a day. Use the adjustment drop-down to align with your local authority's date."}}, {"@type": "Question", "name": "How many days are in a Hijri year?", "acceptedAnswer": {"@type": "Answer", "text": "A Hijri year has 12 lunar months of 29 or 30 days, giving 354 or 355 days. This is about 11 days shorter than a Gregorian year, so Islamic dates shift earlier through the seasons."}}, {"@type": "Question", "name": "Which years can I convert?", "acceptedAnswer": {"@type": "Answer", "text": "Gregorian dates from 1925 to 2174 and Hijri years from 1300 to 1600 AH, which is the range supported by the Umm al-Qura calendar in browsers."}}, {"@type": "Question", "name": "Why do I get an error for day 30 of some months?", "acceptedAnswer": {"@type": "Answer", "text": "Islamic months last either 29 or 30 days, so some months do not have a 30th day. The converter tells you when a date does not exist in the chosen month and year."}}, {"@type": "Question", "name": "Does the converter work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once the page has loaded, conversions use your browser's built-in calendar and do not need the internet or send any data to us."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Islamic (Hijri) & Gregorian Date Converter", "url": "https://your-domain.com/hijri-date-converter.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "See today's Hijri and Gregorian date and convert dates both ways between the Gregorian and Islamic (Umm al-Qura) calendars. Free, instant and works offline in your browser."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html" aria-current="page">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › Hijri Date Converter</nav>
+    <h1>Islamic (Hijri) &amp; Gregorian Date Converter</h1>
+    <p>Today&#x27;s Hijri date at a glance, plus a two-way converter between the Gregorian and Islamic calendars.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="hj-today">
+  <h2 id="hj-today" style="margin-top:0;color:var(--slate-dark)">Today's date</h2>
+  <div class="today-box" aria-live="polite">
+    <div class="today"><div class="lbl">Hijri (Islamic) date</div><div class="val" id="h-today-h">…</div><div class="ar" id="h-today-ar" lang="ar"></div></div>
+    <div class="today alt"><div class="lbl">Gregorian date</div><div class="val" id="h-today-g">…</div></div>
+  </div>
+  <div class="field" style="max-width:380px;margin-top:16px">
+    <label for="h-adj">Local moon-sighting adjustment <span class="hint">(shifts the Hijri date shown above)</span></label>
+    <select id="h-adj"><option value="-2">−2 days</option><option value="-1">−1 day</option><option value="0" selected>No adjustment</option><option value="1">+1 day</option><option value="2">+2 days</option></select>
+  </div>
+  <p class="hint" id="h-method" style="margin-bottom:0"></p>
+</section>
+
+<div class="form-grid" style="margin-top:20px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+  <section class="card" aria-labelledby="g2h-title" style="margin-top:0">
+    <h2 id="g2h-title" style="margin-top:0;font-size:1.25rem;color:var(--slate-dark)">Gregorian → Hijri</h2>
+    <form id="g2h" novalidate>
+      <div class="field"><label for="g-date">Gregorian date</label><input type="date" id="g-date" min="1925-01-01" max="2174-12-31" required></div>
+      <div class="field" style="margin-top:12px"><label for="g-adj">Moon-sighting adjustment</label><select id="g-adj"><option value="-1">−1 day</option><option value="0" selected>None</option><option value="1">+1 day</option></select></div>
+      <div class="btn-row"><button class="btn" type="submit">Convert to Hijri</button></div>
+    </form>
+    <div id="g-out" hidden></div>
+  </section>
+
+  <section class="card" aria-labelledby="h2g-title" style="margin-top:0">
+    <h2 id="h2g-title" style="margin-top:0;font-size:1.25rem;color:var(--slate-dark)">Hijri → Gregorian</h2>
+    <form id="h2g" novalidate>
+      <div class="form-grid" style="grid-template-columns:90px 1fr 110px">
+        <div class="field"><label for="h-day">Day</label><input type="number" id="h-day" min="1" max="30" inputmode="numeric"></div>
+        <div class="field"><label for="h-month">Month</label><select id="h-month"></select></div>
+        <div class="field"><label for="h-year">Year (AH)</label><input type="number" id="h-year" min="1300" max="1600" inputmode="numeric"></div>
+      </div>
+      <div class="field" style="margin-top:12px"><label for="h-adj2">Moon-sighting adjustment</label><select id="h-adj2"><option value="-1">−1 day</option><option value="0" selected>None</option><option value="1">+1 day</option></select></div>
+      <div class="btn-row"><button class="btn" type="submit">Convert to Gregorian</button></div>
+    </form>
+    <div id="h-out" hidden></div>
+  </section>
+</div>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About the Hijri and Gregorian date converter</h2>
+  <p>The Islamic calendar, also called the Hijri calendar, is a lunar calendar that began with the migration (<em>Hijra</em>) of the Prophet Muhammad ﷺ from Makkah to Madinah in 622 CE. Its twelve months follow the phases of the moon, so a year has about 354 or 355 days – roughly eleven days shorter than the Gregorian solar year. That is why Ramadan, Hajj and the two Eids move earlier through the seasons every year. This tool shows today's Hijri date automatically and converts any date in either direction.</p>
+
+  <h3>How to use the converter</h3>
+  <ol>
+    <li>Look at the two panels at the top: they display today's Hijri date (in English letters and in Arabic script) and today's Gregorian date, taken from your device clock.</li>
+    <li>To convert a Gregorian date, choose it in the Gregorian → Hijri box and press <strong>Convert to Hijri</strong>.</li>
+    <li>To convert a Hijri date, enter the day, pick the month name and type the year, then press <strong>Convert to Gregorian</strong>.</li>
+    <li>If your country's moon-sighting committee announces a date that differs from the calendar, use the adjustment drop-down to move the result by one or two days.</li>
+  </ol>
+
+  <h3>The twelve Islamic months</h3>
+  <p>The months are Muharram, Safar, Rabi' al-Awwal, Rabi' al-Thani, Jumada al-Ula, Jumada al-Akhirah, Rajab, Sha'ban, Ramadan, Shawwal, Dhu al-Qi'dah and Dhu al-Hijjah. Four of them – Muharram, Rajab, Dhu al-Qi'dah and Dhu al-Hijjah – are sacred months. Each month has 29 or 30 days, depending on when the new crescent is seen.</p>
+
+  <h3>Practical examples</h3>
+  <p>Many Muslims use Hijri dates to plan fasting in Ramadan, the days of Dhul Hijjah, the white days (13th–15th of each month) and the Islamic New Year. Zakat is also tied to the lunar year: your wealth must be held for one Hijri year before Zakat becomes due, so converting your savings date to Hijri helps you pick a fixed Zakat day. Families and businesses also use the converter for documents, school forms, travel papers and historical research that quote Hijri dates.</p>
+
+  <h3>How accurate is it?</h3>
+  <p>The converter uses the Umm al-Qura calendar built into modern browsers, which is the official civil calendar of Saudi Arabia and covers the years 1300 to 1600 AH. Umm al-Qura is calculated astronomically in advance, whereas many countries start their months by actually sighting the crescent. As a result, the date you see locally can differ by one day. Religious observances such as the first day of Ramadan and Eid should always follow the announcement of your local authority; use the adjustment option to match it. If your browser lacks the Umm al-Qura calendar, the tool falls back to the tabular Islamic calendar, which can differ by a day or two from the sighted calendar.</p>
+  <p>Everything runs on your device. The dates you type are never sent to a server.</p>
+
+  <section class="faq" aria-labelledby="hj-faq">
+    <h2 id="hj-faq">Frequently asked questions</h2>
+    <details><summary>Why is the Hijri date different from my local moon-sighting announcement?</summary><p>The tool uses a pre-calculated astronomical calendar, while many communities start months by sighting the new moon. These can differ by a day. Use the adjustment drop-down to align with your local authority's date.</p></details>
+    <details><summary>How many days are in a Hijri year?</summary><p>A Hijri year has 12 lunar months of 29 or 30 days, giving 354 or 355 days. This is about 11 days shorter than a Gregorian year, so Islamic dates shift earlier through the seasons.</p></details>
+    <details><summary>Which years can I convert?</summary><p>Gregorian dates from 1925 to 2174 and Hijri years from 1300 to 1600 AH, which is the range supported by the Umm al-Qura calendar in browsers.</p></details>
+    <details><summary>Why do I get an error for day 30 of some months?</summary><p>Islamic months last either 29 or 30 days, so some months do not have a 30th day. The converter tells you when a date does not exist in the chosen month and year.</p></details>
+    <details><summary>Does the converter work offline?</summary><p>Yes. Once the page has loaded, conversions use your browser's built-in calendar and do not need the internet or send any data to us.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/hijri.js" defer></script>
+</body>
+</html>

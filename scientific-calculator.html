@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Scientific &amp; Financial Calculator with History, Memory, EMI | NoorTools</title>
+<meta name="description" content="Free online scientific calculator with percentages, memory keys, calculation history, loan EMI, compound interest and VAT/sales-tax tools. Works in your browser on any device.">
+<link rel="canonical" href="https://your-domain.com/scientific-calculator.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="Online Scientific &amp; Financial Calculator with History, Memory, EMI | NoorTools">
+<meta property="og:description" content="Free online scientific calculator with percentages, memory keys, calculation history, loan EMI, compound interest and VAT/sales-tax tools. Works in your browser on any device.">
+<meta property="og:url" content="https://your-domain.com/scientific-calculator.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does 200 + 10% equal 220 and not 200.1?", "acceptedAnswer": {"@type": "Answer", "text": "When a percentage follows an addition or subtraction, this calculator treats it as a percentage of the number on its left, matching the behaviour of common handheld calculators. A percentage on its own, such as 10%, simply means 0.1."}}, {"@type": "Question", "name": "How do I switch between degrees and radians?", "acceptedAnswer": {"@type": "Answer", "text": "Press the DEG/RAD key. The small label at the top-left of the screen shows the current mode. Degrees are the default, which is what most school and everyday problems use."}}, {"@type": "Question", "name": "What do the memory keys do?", "acceptedAnswer": {"@type": "Answer", "text": "M+ adds the value on screen to memory, M− subtracts it, MR inserts the stored value into your expression and MC clears it. An M = label appears on the screen while memory is in use."}}, {"@type": "Question", "name": "How is the loan EMI calculated?", "acceptedAnswer": {"@type": "Answer", "text": "The EMI uses the standard reducing-balance formula: P × r × (1+r)n ÷ ((1+r)n − 1), where r is the monthly rate and n the number of monthly instalments."}}, {"@type": "Question", "name": "Is my calculation history saved anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The history lives only in your open browser tab and disappears when you close or refresh the page. Nothing is sent to a server."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Scientific & Financial Calculator", "url": "https://your-domain.com/scientific-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free online scientific calculator with percentages, memory keys, calculation history, loan EMI, compound interest and VAT/sales-tax tools. Works in your browser on any device."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html" aria-current="page">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › Scientific &amp; Financial Calculator</nav>
+    <h1>Scientific &amp; Financial Calculator</h1>
+    <p>A fast calculator for everyday sums, percentages, scientific functions and common money calculations – with memory keys and a history log.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="calc-title">
+  <h2 id="calc-title" class="sr-only">Calculator</h2>
+  <div class="tabs" role="tablist" aria-label="Calculator modes">
+    <button class="tab" role="tab" id="tab-sci" aria-selected="true" aria-controls="panel-sci" type="button">Scientific</button>
+    <button class="tab" role="tab" id="tab-fin" aria-selected="false" aria-controls="panel-fin" type="button">Financial</button>
+  </div>
+
+  <div id="panel-sci" role="tabpanel" aria-labelledby="tab-sci">
+    <div class="calc-layout">
+      <div class="calc" aria-label="Scientific calculator">
+        <div class="screen" aria-live="polite">
+          <div class="flags"><span id="c-mode">DEG</span><span id="c-mem"></span></div>
+          <div class="expr" id="c-expr">&nbsp;</div>
+          <div class="res" id="c-res">0</div>
+        </div>
+        <div class="keys" id="c-keys">
+          <button type="button" class="mem" data-a="mc" aria-label="Memory clear">MC</button>
+          <button type="button" class="mem" data-a="mr" aria-label="Memory recall">MR</button>
+          <button type="button" class="mem" data-a="mplus" aria-label="Memory add">M+</button>
+          <button type="button" class="mem" data-a="mminus" aria-label="Memory subtract">M−</button>
+          <button type="button" class="mem" data-a="deg" aria-label="Toggle degrees and radians">DEG/RAD</button>
+
+          <button type="button" data-k="sin(">sin</button>
+          <button type="button" data-k="cos(">cos</button>
+          <button type="button" data-k="tan(">tan</button>
+          <button type="button" data-k="log(">log</button>
+          <button type="button" data-k="ln(">ln</button>
+
+          <button type="button" data-k="asin(">sin⁻¹</button>
+          <button type="button" data-k="acos(">cos⁻¹</button>
+          <button type="button" data-k="atan(">tan⁻¹</button>
+          <button type="button" data-k="sqrt(" aria-label="Square root">√</button>
+          <button type="button" data-k="^" aria-label="Power">xʸ</button>
+
+          <button type="button" data-k="π">π</button>
+          <button type="button" data-k="e">e</button>
+          <button type="button" data-k="(">(</button>
+          <button type="button" data-k=")">)</button>
+          <button type="button" data-k="!" aria-label="Factorial">n!</button>
+
+          <button type="button" class="clr" data-a="ac">AC</button>
+          <button type="button" class="clr" data-a="del" aria-label="Delete last">⌫</button>
+          <button type="button" data-k="%" aria-label="Percent">%</button>
+          <button type="button" class="op" data-k="÷" aria-label="Divide">÷</button>
+          <button type="button" data-k="Ans">Ans</button>
+
+          <button type="button" class="num" data-k="7">7</button>
+          <button type="button" class="num" data-k="8">8</button>
+          <button type="button" class="num" data-k="9">9</button>
+          <button type="button" class="op" data-k="×" aria-label="Multiply">×</button>
+          <button type="button" data-a="sign" aria-label="Change sign">±</button>
+
+          <button type="button" class="num" data-k="4">4</button>
+          <button type="button" class="num" data-k="5">5</button>
+          <button type="button" class="num" data-k="6">6</button>
+          <button type="button" class="op" data-k="-" aria-label="Subtract">−</button>
+          <button type="button" data-k="abs(">|x|</button>
+
+          <button type="button" class="num" data-k="1">1</button>
+          <button type="button" class="num" data-k="2">2</button>
+          <button type="button" class="num" data-k="3">3</button>
+          <button type="button" class="op" data-k="+" aria-label="Add">+</button>
+          <button type="button" data-k="exp(">eˣ</button>
+
+          <button type="button" class="num" data-k="0" style="grid-column:span 2">0</button>
+          <button type="button" class="num" data-k=".">.</button>
+          <button type="button" class="eq" data-a="eq" style="grid-column:span 2" aria-label="Equals">=</button>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin:0 0 8px;color:var(--slate-dark)">History log</h3>
+        <ul class="history" id="c-history" aria-label="Calculation history"></ul>
+        <div class="btn-row"><button type="button" class="btn ghost small" id="c-clear-hist">Clear history</button></div>
+        <p class="hint">Click an entry to reuse its result. You can also type with your keyboard: digits, + − * / ( ) ^ %, Enter for equals, Backspace to delete.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="panel-fin" role="tabpanel" aria-labelledby="tab-fin" hidden>
+    <div class="form-grid" style="align-items:start">
+      <form id="f-emi" class="card" novalidate>
+        <h3 style="margin-top:0">Loan EMI</h3>
+        <div class="field"><label for="f-emi-p">Loan amount</label><input type="number" id="f-emi-p" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-emi-r">Annual interest rate (%)</label><input type="number" id="f-emi-r" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-emi-n">Tenure</label><input type="number" id="f-emi-n" min="1" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-emi-u">Tenure unit</label><select id="f-emi-u"><option value="m">Months</option><option value="y">Years</option></select></div>
+        <div class="btn-row"><button class="btn" type="submit">Calculate EMI</button></div>
+        <div id="f-emi-out" hidden></div>
+      </form>
+      <form id="f-ci" class="card" novalidate>
+        <h3 style="margin-top:0">Compound interest</h3>
+        <div class="field"><label for="f-ci-p">Starting amount</label><input type="number" id="f-ci-p" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-ci-r">Annual rate (%)</label><input type="number" id="f-ci-r" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-ci-y">Years</label><input type="number" id="f-ci-y" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-ci-m">Compounded</label><select id="f-ci-m"><option value="1">Yearly</option><option value="2">Half-yearly</option><option value="4">Quarterly</option><option value="12" selected>Monthly</option></select></div>
+        <div class="field" style="margin-top:10px"><label for="f-ci-c">Contribution each period <span class="hint">(optional)</span></label><input type="number" id="f-ci-c" min="0" step="any" inputmode="decimal"></div>
+        <div class="btn-row"><button class="btn" type="submit">Calculate growth</button></div>
+        <div id="f-ci-out" hidden></div>
+      </form>
+      <form id="f-tax" class="card" novalidate>
+        <h3 style="margin-top:0">Tax / VAT &amp; discount</h3>
+        <div class="field"><label for="f-tax-a">Amount</label><input type="number" id="f-tax-a" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-tax-t">Tax rate (%)</label><input type="number" id="f-tax-t" min="0" step="any" inputmode="decimal"></div>
+        <div class="field" style="margin-top:10px"><label for="f-tax-d">Discount (%) <span class="hint">(add-tax mode only)</span></label><input type="number" id="f-tax-d" min="0" max="100" step="any" inputmode="decimal" value="0"></div>
+        <div class="field" style="margin-top:10px"><label for="f-tax-m">Mode</label><select id="f-tax-m"><option value="add">Add tax to price</option><option value="remove">Remove tax from price</option></select></div>
+        <div class="btn-row"><button class="btn" type="submit">Calculate</button></div>
+        <div id="f-tax-out" hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About this scientific and financial calculator</h2>
+  <p>This free online calculator combines everyday arithmetic with scientific functions and a set of money tools, so one tab covers homework, shop counters, budgeting and small-business maths. It runs entirely in your browser, opens instantly on a phone or computer, and needs no installation or account. Every sum you make stays on your device.</p>
+
+  <h3>What it can do</h3>
+  <ul>
+    <li><strong>Standard arithmetic</strong> with brackets, powers, square roots and factorials, following the correct order of operations.</li>
+    <li><strong>Percentages</strong> that behave the way shop calculators do: 200 + 10% gives 220, and 50% on its own gives 0.5.</li>
+    <li><strong>Scientific functions:</strong> sine, cosine, tangent and their inverses, logarithms, natural logs, e<sup>x</sup>, absolute value, π and e, with a DEG/RAD switch.</li>
+    <li><strong>Memory keys:</strong> M+ adds the current result to memory, M− subtracts it, MR recalls it and MC clears it.</li>
+    <li><strong>History log:</strong> your last 50 calculations are listed beside the keypad. Click any entry to reuse the result.</li>
+    <li><strong>Financial tab:</strong> a loan EMI calculator, a compound interest calculator with optional regular contributions, and a tax/VAT tool that can add tax to a price or strip it out.</li>
+  </ul>
+
+  <h3>How to use it, step by step</h3>
+  <ol>
+    <li>Tap the keys or type with your keyboard. The grey line shows your expression and the large figure shows a live result.</li>
+    <li>Press <strong>=</strong> or Enter to lock in the answer and add it to the history log.</li>
+    <li>Use <strong>Ans</strong> to bring the last answer into a new calculation, or just press an operator to continue from it.</li>
+    <li>For trigonometry, check whether the screen says DEG or RAD and press the DEG/RAD key to switch.</li>
+    <li>Open the <strong>Financial</strong> tab for loan, savings and tax calculations, fill in the boxes and press the button on the card you need.</li>
+  </ol>
+
+  <h3>Practical examples</h3>
+  <p><strong>Discounted price:</strong> to take 15% off 2,400, type 2400 − 15% and the answer is 2,040. <strong>Right-angled triangle:</strong> in degree mode, sin(30) returns 0.5 and tan(45) returns 1. <strong>Loan planning:</strong> a 500,000 loan at 12% a year over 36 months has an EMI of about 16,607; the card also shows the total interest so you can compare offers. <strong>Savings goal:</strong> in the compound interest card, 10,000 at 8% a year for 10 years compounded monthly grows to roughly 22,196.</p>
+
+  <h3>Accuracy and privacy</h3>
+  <p>Results are shown to 12 significant digits, which removes the tiny floating-point noise that computers produce (for example 0.1 + 0.2 correctly shows 0.3). Financial results are estimates: real lenders may round instalments, add fees or use different day-count rules, so always confirm figures with your bank. Because the calculator works offline in your browser, nothing you enter is uploaded or stored.</p>
+
+  <section class="faq" aria-labelledby="calc-faq">
+    <h2 id="calc-faq">Frequently asked questions</h2>
+    <details><summary>Why does 200 + 10% equal 220 and not 200.1?</summary><p>When a percentage follows an addition or subtraction, this calculator treats it as a percentage of the number on its left, matching the behaviour of common handheld calculators. A percentage on its own, such as 10%, simply means 0.1.</p></details>
+    <details><summary>How do I switch between degrees and radians?</summary><p>Press the DEG/RAD key. The small label at the top-left of the screen shows the current mode. Degrees are the default, which is what most school and everyday problems use.</p></details>
+    <details><summary>What do the memory keys do?</summary><p>M+ adds the value on screen to memory, M− subtracts it, MR inserts the stored value into your expression and MC clears it. An M = label appears on the screen while memory is in use.</p></details>
+    <details><summary>How is the loan EMI calculated?</summary><p>The EMI uses the standard reducing-balance formula: P × r × (1+r)<sup>n</sup> ÷ ((1+r)<sup>n</sup> − 1), where r is the monthly rate and n the number of monthly instalments.</p></details>
+    <details><summary>Is my calculation history saved anywhere?</summary><p>No. The history lives only in your open browser tab and disappears when you close or refresh the page. Nothing is sent to a server.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/calculator.js" defer></script>
+</body>
+</html>

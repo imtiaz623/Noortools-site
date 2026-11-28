@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF to Text Converter – Extract Text from PDF &amp; Export to Word, Excel, CSV | NoorTools</title>
+<meta name="description" content="Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded.">
+<link rel="canonical" href="https://your-domain.com/pdf-to-text.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="PDF to Text Converter – Extract Text from PDF &amp; Export to Word, Excel, CSV | NoorTools">
+<meta property="og:description" content="Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded.">
+<meta property="og:url" content="https://your-domain.com/pdf-to-text.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The PDF is processed locally in your browser. Neither the file nor the extracted text is sent to any server."}}, {"@type": "Question", "name": "Why does the tool say no text was found?", "acceptedAnswer": {"@type": "Answer", "text": "The PDF is probably a scan or an image-only document. Those pages contain pictures of words rather than text, so you would need OCR software to convert them."}}, {"@type": "Question", "name": "Can it extract tables?", "acceptedAnswer": {"@type": "Answer", "text": "It detects columns by looking for wide gaps between text on the same line, which works well for simple tables in text-based PDFs. Complicated tables with merged cells may need manual clean-up in Excel."}}, {"@type": "Question", "name": "Will the Word file keep my formatting?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Word download contains the extracted text only. Fonts, images and exact layout from the PDF are not carried over."}}, {"@type": "Question", "name": "Can I open a password-protected PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Remove the password using the program that created the file or a trusted PDF viewer, then try again."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF to Text & Word/Excel Data Extractor", "url": "https://your-domain.com/pdf-to-text.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html" aria-current="page">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › PDF to Text / Word / Excel</nav>
+    <h1>PDF to Text &amp; Word/Excel Data Extractor</h1>
+    <p>Pull the text out of any text-based PDF, copy it, or export structured rows to TXT, Word, Excel or CSV – privately, in your browser.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="pt-title">
+  <h2 id="pt-title" style="margin-top:0;color:var(--slate-dark)">Extract text from a PDF</h2>
+  <p class="privacy-note">🔒 100% client-side: your PDF is read inside your browser by PDF.js and is never uploaded to any server.</p>
+  <div class="dropzone" id="pt-drop" tabindex="0" role="button" aria-label="Choose a PDF or drop it here">
+    <p style="margin:0"><strong>Click to choose a PDF</strong> or drag and drop it here</p>
+    <p class="hint" style="margin:6px 0 0">Text-based PDFs up to 80 MB</p>
+    <input type="file" id="pt-input" accept="application/pdf,.pdf">
+  </div>
+  <div class="progress" id="pt-progress" aria-hidden="true"><div></div></div>
+  <div id="pt-status" hidden></div>
+
+  <div id="pt-output" hidden>
+    <div class="stats" id="pt-stats"></div>
+    <label for="pt-text">Extracted text <span class="hint">(you can edit it before copying)</span></label>
+    <textarea id="pt-text" class="output" spellcheck="false"></textarea>
+    <div class="form-grid" style="margin-top:14px">
+      <label class="check"><input type="checkbox" id="pt-tabs" checked> Use tab characters between columns (good for pasting into Excel)</label>
+      <label class="check"><input type="checkbox" id="pt-sheets"> Excel: one sheet per page</label>
+      <label class="check"><input type="checkbox" id="pt-num" checked> Excel/CSV: convert numeric text to numbers</label>
+    </div>
+    <div class="btn-row">
+      <button class="btn" type="button" id="pt-copy">Copy text</button>
+      <button class="btn secondary" type="button" id="pt-txt">Download .txt</button>
+      <button class="btn secondary" type="button" id="pt-doc">Download Word (.doc)</button>
+      <button class="btn secondary" type="button" id="pt-xlsx">Download Excel (.xlsx)</button>
+      <button class="btn secondary" type="button" id="pt-csv">Download .csv</button>
+    </div>
+  </div>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About the PDF to Text and Word/Excel extractor</h2>
+  <p>PDF files are great for sharing but awkward for editing. If you need the words from a report, an article, a statement or a form, copying them by hand is slow and error-prone. This tool reads a PDF, pulls out the text on every page, and lets you copy it, save it as a plain text file or a Word-compatible document, or export table-like rows to Excel or CSV. It works entirely in your browser using the trusted PDF.js library from Mozilla.</p>
+
+  <h3>How to extract text, step by step</h3>
+  <ol>
+    <li>Click the upload box or drop a PDF onto it. Reading starts immediately and a progress bar shows each page being processed.</li>
+    <li>Review the text in the editor. Page breaks are marked with "--- Page N ---" for longer files, and you can correct anything before you use it.</li>
+    <li>Press <strong>Copy text</strong> to paste it elsewhere, or download it as <strong>.txt</strong> or <strong>Word (.doc)</strong>.</li>
+    <li>For data, tick the options you want and press <strong>Download Excel (.xlsx)</strong> or <strong>.csv</strong>. Text that sits in the same horizontal line but is separated by a wide gap is placed into separate columns.</li>
+  </ol>
+
+  <h3>What works best</h3>
+  <p>The extractor works on PDFs that contain real, selectable text, which includes most documents exported from Word, Google Docs, accounting software, websites and bank portals. If you can highlight words with your mouse in a PDF viewer, this tool can read them. PDFs made by scanning paper or by saving a photo are really pictures of text; they need optical character recognition (OCR) software, and the tool will tell you when it finds no text. Complex layouts with multiple columns, headers and footers may come out in a different reading order, so review the result.</p>
+
+  <h3>Practical examples</h3>
+  <ul>
+    <li>Copy a paragraph from a research paper into your notes without broken line endings.</li>
+    <li>Pull a list of transactions from a text-based statement into a spreadsheet to analyse your spending.</li>
+    <li>Save a policy document as a Word-compatible file so you can edit and reformat it.</li>
+    <li>Extract text from a PDF form to translate or proofread it.</li>
+  </ul>
+
+  <h3>Your files stay private</h3>
+  <p>Documents often contain personal or financial information, so privacy matters. This tool never uploads your PDF: the file is read by your browser, the text is created in memory, and everything disappears when you close the page. The Word download is a simple HTML-based .doc file that opens in Microsoft Word and other word processors; layout, fonts and images from the original PDF are not preserved. Password-protected PDFs must be unlocked first. We recommend checking extracted numbers carefully before using them for accounting or legal purposes.</p>
+
+  <section class="faq" aria-labelledby="pt-faq">
+    <h2 id="pt-faq">Frequently asked questions</h2>
+    <details><summary>Is my PDF uploaded anywhere?</summary><p>No. The PDF is processed locally in your browser. Neither the file nor the extracted text is sent to any server.</p></details>
+    <details><summary>Why does the tool say no text was found?</summary><p>The PDF is probably a scan or an image-only document. Those pages contain pictures of words rather than text, so you would need OCR software to convert them.</p></details>
+    <details><summary>Can it extract tables?</summary><p>It detects columns by looking for wide gaps between text on the same line, which works well for simple tables in text-based PDFs. Complicated tables with merged cells may need manual clean-up in Excel.</p></details>
+    <details><summary>Will the Word file keep my formatting?</summary><p>No. The Word download contains the extracted text only. Fonts, images and exact layout from the PDF are not carried over.</p></details>
+    <details><summary>Can I open a password-protected PDF?</summary><p>Not directly. Remove the password using the program that created the file or a trusted PDF viewer, then try again.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script src="js/pdf-extract.js" defer></script>
+<script src="js/pdf-to-text.js" defer></script>
+</body>
+</html>

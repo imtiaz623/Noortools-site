@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel to PDF Converter – Convert XLSX &amp; CSV Spreadsheets to PDF | NoorTools</title>
+<meta name="description" content="Convert Excel (.xlsx, .xls) and CSV spreadsheets to formatted PDF files online. Preview your data, pick page size and orientation. 100% client-side – files never leave your device.">
+<link rel="canonical" href="https://your-domain.com/excel-to-pdf.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="Excel to PDF Converter – Convert XLSX &amp; CSV Spreadsheets to PDF | NoorTools">
+<meta property="og:description" content="Convert Excel (.xlsx, .xls) and CSV spreadsheets to formatted PDF files online. Preview your data, pick page size and orientation. 100% client-side – files never leave your device.">
+<meta property="og:url" content="https://your-domain.com/excel-to-pdf.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my spreadsheet uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The file is read and converted entirely inside your browser, so it stays on your device."}}, {"@type": "Question", "name": "Which file types can I convert?", "acceptedAnswer": {"@type": "Answer", "text": "Excel workbooks (.xlsx, .xls, .xlsm) and comma-separated CSV files. Each sheet of a workbook can be previewed and converted."}}, {"@type": "Question", "name": "Will colours, charts and formulas be kept?", "acceptedAnswer": {"@type": "Answer", "text": "No. The PDF contains the displayed cell values in a clean table style. Charts, images, cell colours and formulas are not included."}}, {"@type": "Question", "name": "My table is very wide. What happens?", "acceptedAnswer": {"@type": "Answer", "text": "Choose landscape and a smaller font. If it still does not fit, the extra columns continue on the following pages instead of being cut off."}}, {"@type": "Question", "name": "Why do some characters look wrong in the PDF?", "acceptedAnswer": {"@type": "Answer", "text": "The PDF uses standard Latin fonts. Text in scripts such as Arabic, Urdu or Chinese may not display correctly in this version."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Excel (XLSX/CSV) to PDF Converter", "url": "https://your-domain.com/excel-to-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert Excel (.xlsx, .xls) and CSV spreadsheets to formatted PDF files online. Preview your data, pick page size and orientation. 100% client-side – files never leave your device."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html" aria-current="page">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › Excel to PDF</nav>
+    <h1>Excel (XLSX/CSV) to PDF Converter</h1>
+    <p>Upload a spreadsheet, preview the table and download it as a clean, formatted PDF – all processed locally in your browser.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="xp-title">
+  <h2 id="xp-title" style="margin-top:0;color:var(--slate-dark)">Convert a spreadsheet to PDF</h2>
+  <p class="privacy-note">🔒 100% client-side: your spreadsheet is parsed by SheetJS in your browser and is never uploaded to any server.</p>
+  <div class="dropzone" id="xp-drop" tabindex="0" role="button" aria-label="Choose a spreadsheet or drop it here">
+    <p style="margin:0"><strong>Click to choose an Excel or CSV file</strong> or drag and drop it here</p>
+    <p class="hint" style="margin:6px 0 0">.xlsx, .xls or .csv · up to 40 MB</p>
+    <input type="file" id="xp-input" accept=".xlsx,.xls,.xlsm,.csv,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel">
+  </div>
+  <div id="xp-status" hidden></div>
+
+  <div id="xp-output" hidden>
+    <div class="form-grid" style="margin-top:18px">
+      <div class="field"><label for="xp-sheet">Sheet to preview</label><select id="xp-sheet"></select></div>
+      <div class="field"><label for="xp-page">Page size</label><select id="xp-page"><option value="a4">A4</option><option value="letter">US Letter</option><option value="legal">US Legal</option><option value="a3">A3</option></select></div>
+      <div class="field"><label for="xp-orient">Orientation</label><select id="xp-orient"><option value="auto">Auto (by column count)</option><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></div>
+      <div class="field"><label for="xp-font">Font size</label><select id="xp-font"><option value="7">Small (7 pt)</option><option value="8.5" selected>Medium (8.5 pt)</option><option value="10">Large (10 pt)</option><option value="12">Extra large (12 pt)</option></select></div>
+    </div>
+    <div class="form-grid" style="margin-top:14px">
+      <label class="check"><input type="checkbox" id="xp-header" checked> Treat first row as header</label>
+      <label class="check"><input type="checkbox" id="xp-zebra" checked> Striped rows</label>
+      <label class="check"><input type="checkbox" id="xp-title" checked> Add title above table</label>
+      <label class="check" id="xp-allwrap" hidden><input type="checkbox" id="xp-all"> Include all sheets</label>
+    </div>
+    <div class="stats" id="xp-stats"></div>
+    <div class="preview" id="xp-preview" tabindex="0" aria-label="Spreadsheet preview"></div>
+    <div class="btn-row"><button class="btn" type="button" id="xp-make">Create PDF</button></div>
+    <div class="progress" id="xp-progress" aria-hidden="true"><div></div></div>
+  </div>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About the Excel and CSV to PDF converter</h2>
+  <p>Spreadsheets are perfect for working with numbers, but they are not always the best format for sharing. Recipients may not own Excel, columns can shift on different screens, and a PDF locks the layout so everyone sees the same thing. This converter reads an .xlsx, .xls or .csv file, shows a clean preview table, and turns the data into a neatly formatted PDF with a coloured header row, light borders and page numbers. It runs fully in your browser using the SheetJS and jsPDF libraries.</p>
+
+  <h3>How to convert a spreadsheet</h3>
+  <ol>
+    <li>Click the upload box or drop your spreadsheet onto it. The file is read straight away and a preview of the first 100 rows appears.</li>
+    <li>If the workbook has several sheets, choose the one to preview, or tick <strong>Include all sheets</strong> to put each sheet in the PDF.</li>
+    <li>Pick a page size, orientation and font size. "Auto" selects landscape for tables with more than six columns, which keeps wide data readable.</li>
+    <li>Decide whether the first row is a header, whether to use striped rows and whether to print a title. Press <strong>Create PDF</strong> to download the result.</li>
+  </ol>
+
+  <h3>Tips for good-looking PDFs</h3>
+  <p>Clean your data first: delete empty helper columns, give every column a clear header and check that numbers are formatted the way you want them to appear, because the converter prints values as they are displayed in the spreadsheet. For wide tables, choose landscape and a smaller font. If a table is wider than a page, the converter continues the extra columns on following pages and keeps each page numbered, so nothing is cut off. Very long text cells wrap onto several lines inside their column.</p>
+
+  <h3>Practical examples</h3>
+  <ul>
+    <li>Send a price list or class timetable to customers who may only have a phone.</li>
+    <li>Turn a monthly expense sheet into a PDF to attach to a report.</li>
+    <li>Share a CSV export from an accounting or e-commerce tool in a format that is easy to read and print.</li>
+    <li>Archive a finished budget so that nobody can accidentally change a formula.</li>
+  </ul>
+
+  <h3>Privacy and what to expect</h3>
+  <p>Your spreadsheet may contain salaries, customer lists or financial records, so it never leaves your computer: parsing and PDF creation both happen in your browser tab. The converter prints values and not formulas, and it does not carry over cell colours, charts, images, merged-cell layouts or conditional formatting. It also uses standard Latin fonts, so text in other scripts may appear incorrectly. If you need an exact visual copy of a styled worksheet, use the Export to PDF option in your spreadsheet program instead. For very large files with tens of thousands of rows the conversion can take a little while on older devices.</p>
+
+  <section class="faq" aria-labelledby="xp-faq">
+    <h2 id="xp-faq">Frequently asked questions</h2>
+    <details><summary>Is my spreadsheet uploaded to a server?</summary><p>No. The file is read and converted entirely inside your browser, so it stays on your device.</p></details>
+    <details><summary>Which file types can I convert?</summary><p>Excel workbooks (.xlsx, .xls, .xlsm) and comma-separated CSV files. Each sheet of a workbook can be previewed and converted.</p></details>
+    <details><summary>Will colours, charts and formulas be kept?</summary><p>No. The PDF contains the displayed cell values in a clean table style. Charts, images, cell colours and formulas are not included.</p></details>
+    <details><summary>My table is very wide. What happens?</summary><p>Choose landscape and a smaller font. If it still does not fit, the extra columns continue on the following pages instead of being cut off.</p></details>
+    <details><summary>Why do some characters look wrong in the PDF?</summary><p>The PDF uses standard Latin fonts. Text in scripts such as Arabic, Urdu or Chinese may not display correctly in this version.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script src="js/excel-to-pdf.js" defer></script>
+</body>
+</html>

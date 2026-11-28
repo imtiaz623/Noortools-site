@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image to PDF Converter – Merge JPG, PNG &amp; WebP into One PDF | NoorTools</title>
+<meta name="description" content="Convert and merge JPG, PNG and WebP images into a single PDF online. Reorder, rotate, choose page size and margins. Files are processed in your browser and never uploaded.">
+<link rel="canonical" href="https://your-domain.com/image-to-pdf.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="Image to PDF Converter – Merge JPG, PNG &amp; WebP into One PDF | NoorTools">
+<meta property="og:description" content="Convert and merge JPG, PNG and WebP images into a single PDF online. Reorder, rotate, choose page size and margins. Files are processed in your browser and never uploaded.">
+<meta property="og:url" content="https://your-domain.com/image-to-pdf.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are my images uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything happens in your browser. The images and the finished PDF never leave your device."}}, {"@type": "Question", "name": "Which image formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "JPG/JPEG, PNG and WebP. Other formats, such as HEIC from some iPhones, should first be converted or exported as JPG."}}, {"@type": "Question", "name": "Can I change the order of the pages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Drag the thumbnails into the order you want, or use the left and right arrow buttons under each image. The number badge shows the page order."}}, {"@type": "Question", "name": "How can I make the PDF smaller?", "acceptedAnswer": {"@type": "Answer", "text": "Choose the \"Small file\" quality setting, use A4 with a margin, and remove images you do not need. Large phone photos are also automatically scaled down to a sensible resolution."}}, {"@type": "Question", "name": "Is there a limit on the number of images?", "acceptedAnswer": {"@type": "Answer", "text": "You can add up to 100 images of up to 25 MB each in one go. The practical limit depends on the memory of your device."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image to PDF Converter", "url": "https://your-domain.com/image-to-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert and merge JPG, PNG and WebP images into a single PDF online. Reorder, rotate, choose page size and margins. Files are processed in your browser and never uploaded."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html" aria-current="page">Image to PDF</a><a href="pdf-to-text.html">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › Image to PDF</nav>
+    <h1>Image to PDF Converter</h1>
+    <p>Turn one or many images into a single PDF. Everything runs inside your browser, so your pictures stay private.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="img-title">
+  <h2 id="img-title" style="margin-top:0;color:var(--slate-dark)">Convert images to PDF</h2>
+  <p class="privacy-note">🔒 100% client-side: your images are converted inside your browser and are never uploaded to any server.</p>
+  <div class="dropzone" id="img-drop" tabindex="0" role="button" aria-label="Choose images or drop them here">
+    <p style="margin:0"><strong>Click to choose images</strong> or drag and drop them here</p>
+    <p class="hint" style="margin:6px 0 0">JPG, PNG or WebP · up to 100 images · 25 MB each</p>
+    <input type="file" id="img-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" multiple>
+  </div>
+  <p id="img-count" class="hint" style="margin:12px 0 0" aria-live="polite">No images selected yet.</p>
+  <ul class="thumbs" id="img-list" aria-label="Selected images (drag to reorder)"></ul>
+
+  <div class="form-grid" style="margin-top:20px">
+    <div class="field"><label for="img-size">Page size</label><select id="img-size"><option value="a4">A4</option><option value="letter">US Letter</option><option value="fit">Fit to each image</option></select></div>
+    <div class="field"><label for="img-orient">Orientation</label><select id="img-orient"><option value="auto">Auto (match image)</option><option value="portrait">Portrait</option><option value="landscape">Landscape</option></select></div>
+    <div class="field"><label for="img-margin">Margin</label><select id="img-margin"><option value="0">None</option><option value="10" selected>Small (10 mm)</option><option value="20">Large (20 mm)</option></select></div>
+    <div class="field"><label for="img-quality">Image quality</label><select id="img-quality"><option value="0.95">High (larger file)</option><option value="0.85" selected>Balanced</option><option value="0.7">Small file</option></select></div>
+  </div>
+  <div class="btn-row">
+    <button class="btn" type="button" id="img-make" disabled>Create PDF</button>
+    <button class="btn ghost" type="button" id="img-clear" hidden>Remove all</button>
+  </div>
+  <div class="progress" id="img-progress" aria-hidden="true"><div></div></div>
+  <div id="img-status" hidden></div>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About the Image to PDF converter</h2>
+  <p>Many offices, schools and government portals ask for documents as a single PDF, yet photos and scans usually live as separate JPG or PNG files. This tool merges as many images as you like into one tidy PDF, in the order you choose. Because the conversion happens inside your own browser, it works quickly, needs no sign-up, and keeps sensitive pictures such as ID cards, receipts and certificates on your device.</p>
+
+  <h3>How to turn images into a PDF</h3>
+  <ol>
+    <li>Click the upload area, or drag your JPG, PNG or WebP files onto it. You can add more files at any time.</li>
+    <li>Check the thumbnails. Drag a picture to a new position, or use the arrow buttons to move it earlier or later. The ⟳ button rotates a sideways photo and ✕ removes it.</li>
+    <li>Choose a page size (A4, US Letter, or fit each page to its image), the orientation, the margin and the image quality.</li>
+    <li>Press <strong>Create PDF</strong>. Your browser builds the file and downloads it, with each image on its own page.</li>
+  </ol>
+
+  <h3>Choosing the best settings</h3>
+  <p>For documents you plan to print or email, A4 or Letter with a small margin looks neat and professional. Pick "Fit to each image" when you want pages that match the exact picture size, which suits artwork, screenshots and posters. "Balanced" quality keeps text in scanned pages readable while holding the file size down; use "High" for photographs you may print, and "Small file" when you must stay under an upload limit, for example 1 MB for a visa application form.</p>
+
+  <h3>Practical examples</h3>
+  <ul>
+    <li>Combine the front and back photos of an identity card into a two-page PDF for a bank form.</li>
+    <li>Merge phone photos of handwritten notes or textbook pages into a single study file.</li>
+    <li>Gather receipts for an expense claim into one document, in date order.</li>
+    <li>Turn several screenshots into a simple how-to PDF for colleagues.</li>
+  </ul>
+
+  <h3>Privacy and limits</h3>
+  <p>Unlike many online converters, the files are not uploaded to an external server. Images are read by JavaScript in your browser tab and the PDF is created locally, which means there is nothing to delete afterwards and no copy held by us. Large batches use your device's memory, so very big photos may take a moment on older phones. Transparent PNG areas appear on a white background, and animated WebP images contribute only their first frame. For best results, rotate images before converting so that every page reads the right way up.</p>
+
+  <section class="faq" aria-labelledby="img-faq">
+    <h2 id="img-faq">Frequently asked questions</h2>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. Everything happens in your browser. The images and the finished PDF never leave your device.</p></details>
+    <details><summary>Which image formats are supported?</summary><p>JPG/JPEG, PNG and WebP. Other formats, such as HEIC from some iPhones, should first be converted or exported as JPG.</p></details>
+    <details><summary>Can I change the order of the pages?</summary><p>Yes. Drag the thumbnails into the order you want, or use the left and right arrow buttons under each image. The number badge shows the page order.</p></details>
+    <details><summary>How can I make the PDF smaller?</summary><p>Choose the "Small file" quality setting, use A4 with a margin, and remove images you do not need. Large phone photos are also automatically scaled down to a sensible resolution.</p></details>
+    <details><summary>Is there a limit on the number of images?</summary><p>You can add up to 100 images of up to 25 MB each in one go. The practical limit depends on the memory of your device.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="js/image-to-pdf.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF to Excel Converter – Extract PDF Tables to XLSX &amp; CSV | NoorTools</title>
+<meta name="description" content="Convert text-based PDF tables to an Excel (.xlsx) spreadsheet or CSV online. Preview the extracted rows and download. Processing happens in your browser; nothing is uploaded.">
+<link rel="canonical" href="https://your-domain.com/pdf-to-excel.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:title" content="PDF to Excel Converter – Extract PDF Tables to XLSX &amp; CSV | NoorTools">
+<meta property="og:description" content="Convert text-based PDF tables to an Excel (.xlsx) spreadsheet or CSV online. Preview the extracted rows and download. Processing happens in your browser; nothing is uploaded.">
+<meta property="og:url" content="https://your-domain.com/pdf-to-excel.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<!-- Google AdSense: after approval, add your account script here, e.g.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my PDF uploaded or stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion is performed in your browser and the file never leaves your device."}}, {"@type": "Question", "name": "Why are my columns not perfectly aligned?", "acceptedAnswer": {"@type": "Answer", "text": "PDFs do not contain real tables, only positioned text, so the tool estimates columns from gaps. Simple tables convert well; complex layouts may need small manual fixes in Excel."}}, {"@type": "Question", "name": "Does it work on scanned PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "No. Scanned PDFs are images without selectable text. You would need an OCR program to recognise the text first."}}, {"@type": "Question", "name": "What does \"Convert numeric text to numbers\" do?", "acceptedAnswer": {"@type": "Answer", "text": "It turns values such as 1,250.50 or (300) into real numbers so Excel can sum, sort and chart them. Text with leading zeros, like account codes, is left unchanged."}}, {"@type": "Question", "name": "Can I get a CSV instead of XLSX?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use the .csv button to download a plain-text file that opens in Excel, Google Sheets and most data tools."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF to Excel (XLSX) Converter", "url": "https://your-domain.com/pdf-to-excel.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert text-based PDF tables to an Excel (.xlsx) spreadsheet or CSV online. Preview the extracted rows and download. Processing happens in your browser; nothing is uploaded."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html" aria-current="page">PDF to Excel</a></div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › PDF to Excel</nav>
+    <h1>PDF to Excel (XLSX) Converter</h1>
+    <p>Extract rows and columns from a text-based PDF and download them as an Excel spreadsheet, without uploading your document anywhere.</p>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="px-title">
+  <h2 id="px-title" style="margin-top:0;color:var(--slate-dark)">Convert a PDF to Excel</h2>
+  <p class="privacy-note">🔒 100% client-side: your PDF is processed in your browser and is never uploaded to any server.</p>
+  <div class="dropzone" id="px-drop" tabindex="0" role="button" aria-label="Choose a PDF or drop it here">
+    <p style="margin:0"><strong>Click to choose a PDF</strong> or drag and drop it here</p>
+    <p class="hint" style="margin:6px 0 0">Text-based PDFs with table-like data · up to 80 MB</p>
+    <input type="file" id="px-input" accept="application/pdf,.pdf">
+  </div>
+  <div class="progress" id="px-progress" aria-hidden="true"><div></div></div>
+  <div id="px-status" hidden></div>
+
+  <div id="px-output" hidden>
+    <div class="stats" id="px-stats"></div>
+    <div class="form-grid" style="margin-top:8px">
+      <div class="field"><label for="px-layout">Spreadsheet layout</label><select id="px-layout"><option value="one">All pages in one sheet</option><option value="pages">One sheet per PDF page</option></select></div>
+      <label class="check" style="align-self:end"><input type="checkbox" id="px-num" checked> Convert numeric text to numbers</label>
+    </div>
+    <p class="hint" style="margin:14px 0 0">Preview of the first 40 extracted rows:</p>
+    <div class="preview" id="px-preview" tabindex="0" aria-label="Extracted data preview"></div>
+    <div class="btn-row">
+      <button class="btn" type="button" id="px-xlsx">Download Excel (.xlsx)</button>
+      <button class="btn secondary" type="button" id="px-csv">Download .csv</button>
+    </div>
+  </div>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <h2>About the PDF to Excel converter</h2>
+  <p>Financial statements, price lists, timetables and reports are often distributed as PDFs, but you cannot sort, filter or calculate inside a PDF. This converter reads the text on every page of a PDF, arranges it into rows and columns using the position of each word, and gives you a spreadsheet you can open in Excel, Google Sheets or LibreOffice. It uses PDF.js and SheetJS inside your browser, so there is nothing to install and your document is not uploaded.</p>
+
+  <h3>How to convert a PDF to an Excel file</h3>
+  <ol>
+    <li>Click the upload box or drag a PDF onto it. A progress bar follows the page-by-page reading.</li>
+    <li>Look at the preview of the first rows to see how the data was split into columns.</li>
+    <li>Choose the layout: all pages combined into one continuous sheet, which suits a table that runs over several pages, or one sheet per page.</li>
+    <li>Leave "Convert numeric text to numbers" ticked if you want to total or sort amounts. Values like 1,250.50 and (300) become true numbers, while codes with leading zeros stay as text.</li>
+    <li>Press <strong>Download Excel (.xlsx)</strong>, or <strong>.csv</strong> for a universal plain-text spreadsheet.</li>
+  </ol>
+
+  <h3>How the table detection works</h3>
+  <p>Each PDF page is a collection of text fragments with coordinates. The tool groups fragments that sit on the same horizontal line into a row, and starts a new column wherever there is a clear gap between them. This approach is reliable for text-based tables such as bank statements, invoices, marks sheets and tariff lists. It cannot see ruled lines, so tables with wrapped cells, merged cells or several tables side by side may need tidying in Excel after export. Scanned PDFs, which contain only images, have no text to extract and would need OCR software first.</p>
+
+  <h3>Practical examples</h3>
+  <ul>
+    <li>Move transaction lines from a downloaded bank statement into Excel to build a budget or tag expenses.</li>
+    <li>Convert a supplier's PDF price list into a sheet you can sort by price and update.</li>
+    <li>Extract a results table or timetable that was shared as a PDF.</li>
+    <li>Combine multi-page report tables into one continuous sheet for a pivot table.</li>
+  </ul>
+
+  <h3>Privacy and good practice</h3>
+  <p>Documents like statements and invoices are sensitive, so this converter runs only on your device: the PDF is opened in your browser, the spreadsheet is created in memory and then downloaded, and we never receive a copy. Always compare totals in the new spreadsheet with the original PDF, because automatic extraction can occasionally split or merge columns. Page headers and footers are included as extra rows, which you can delete. For legal, tax or accounting use, verify every figure against the source document.</p>
+
+  <section class="faq" aria-labelledby="px-faq">
+    <h2 id="px-faq">Frequently asked questions</h2>
+    <details><summary>Is my PDF uploaded or stored?</summary><p>No. The conversion is performed in your browser and the file never leaves your device.</p></details>
+    <details><summary>Why are my columns not perfectly aligned?</summary><p>PDFs do not contain real tables, only positioned text, so the tool estimates columns from gaps. Simple tables convert well; complex layouts may need small manual fixes in Excel.</p></details>
+    <details><summary>Does it work on scanned PDFs?</summary><p>No. Scanned PDFs are images without selectable text. You would need an OCR program to recognise the text first.</p></details>
+    <details><summary>What does "Convert numeric text to numbers" do?</summary><p>It turns values such as 1,250.50 or (300) into real numbers so Excel can sum, sort and chart them. Text with leading zeros, like account codes, is left unchanged.</p></details>
+    <details><summary>Can I get a CSV instead of XLSX?</summary><p>Yes. Use the .csv button to download a plain-text file that opens in Excel, Google Sheets and most data tools.</p></details>
+  </section>
+</article>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your Google AdSense <ins class="adsbygoogle"> unit here after approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>NoorTools</h3>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.</p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script src="js/pdf-extract.js" defer></script>
+<script src="js/pdf-to-excel.js" defer></script>
+</body>
+</html>
