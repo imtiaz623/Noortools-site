@@ -66,6 +66,9 @@
   }
   adjEl.addEventListener('change', renderToday);
   renderToday();
+  // Keep the date correct if the page stays open past midnight.
+  var shownDay = new Date().getDate();
+  setInterval(function () { var d = new Date().getDate(); if (d !== shownDay) { shownDay = d; renderToday(); } }, 60000);
 
   // ----- Gregorian -> Hijri -----
   var gIn = document.getElementById('g-date'), gOut = document.getElementById('g-out');
@@ -99,6 +102,17 @@
     hOut.className = 'msg ok'; hOut.hidden = false;
     hOut.innerHTML = '<strong>' + NT.esc(gregLong(ms)) + '</strong><br>' + NT.esc(hijriText({ y: y, m: m, d: d }));
   });
+
+  // Show today's conversions straight away and offer one-click reset to today.
+  function todayIso() { var n = new Date(); return n.getFullYear() + '-' + String(n.getMonth() + 1).padStart(2, '0') + '-' + String(n.getDate()).padStart(2, '0'); }
+  document.getElementById('g-today').addEventListener('click', function () { gIn.value = todayIso(); document.getElementById('g-adj').value = '0'; document.getElementById('g2h').dispatchEvent(new Event('submit', { cancelable: true })); });
+  document.getElementById('h-todaybtn').addEventListener('click', function () {
+    var n = new Date(), t = toHijri(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()));
+    document.getElementById('h-day').value = t.d; hm.value = t.m; document.getElementById('h-year').value = t.y; document.getElementById('h-adj2').value = '0';
+    document.getElementById('h2g').dispatchEvent(new Event('submit', { cancelable: true }));
+  });
+  document.getElementById('g2h').dispatchEvent(new Event('submit', { cancelable: true }));
+  document.getElementById('h2g').dispatchEvent(new Event('submit', { cancelable: true }));
 
   var note = document.getElementById('h-method');
   if (note) note.textContent = intlOK ? 'Calculated with the Umm al-Qura calendar built into your browser.' : 'Your browser does not include the Umm al-Qura calendar, so the tabular Islamic civil calendar is used instead.';

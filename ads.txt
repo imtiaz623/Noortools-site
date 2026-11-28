@@ -1,3 +1,2 @@
-# Placeholder – replace after Google AdSense approval with the line from your AdSense account (Sites > ads.txt).
-# Format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# ads.txt placeholder – no advertising account is connected yet.
+# After Google AdSense approval, replace this file with the single line shown in your AdSense account (Sites > ads.txt).
