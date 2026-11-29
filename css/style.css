@@ -291,3 +291,45 @@ fieldset{border-radius:14px;padding:18px 20px;background:#fcfdfd}
 .site-footer .copy strong{color:#fff;font-weight:600;letter-spacing:.02em}
 .site-footer .copy{text-align:center;line-height:1.9}
 @media(max-width:600px){body{font-size:16px}.card,.guide,.prose{padding:22px 18px}.section{padding:40px 0}.container{padding:0 16px}.btn{padding:12px 18px}.hero h1{font-size:1.85rem}}
+
+/* ===== Install popup (PWA) ===== */
+.install-popup{position:fixed;z-index:200;left:16px;right:16px;bottom:16px;max-width:420px;margin:0 auto;background:#fff;border-radius:18px;box-shadow:0 20px 50px -12px rgba(8,30,45,.45),0 0 0 1px rgba(8,30,45,.08);overflow:hidden;transform:translateY(24px);opacity:0;transition:transform .25s ease,opacity .25s ease}
+.install-popup.show{transform:none;opacity:1}
+@media(min-width:700px){.install-popup{left:auto;right:24px;bottom:24px;margin:0}}
+.inst-head{display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#074f39,#243a52);color:#fff;padding:14px 16px}
+.inst-head h2{margin:0;font-size:1.35rem;color:#fff;letter-spacing:.01em}
+.inst-sub{font-size:.88rem;color:#cfe3da;flex:1}
+.inst-close{background:rgba(255,255,255,.14);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer;line-height:1}
+.inst-close:hover{background:rgba(255,255,255,.26)}
+.inst-body{display:flex;gap:14px;padding:16px;align-items:flex-start}
+.inst-body p{margin:0 0 6px;font-size:.96rem;line-height:1.5;color:var(--ink)}
+.inst-icon{border-radius:12px;flex:none}
+.inst-steps{margin:6px 0 0;padding-left:20px;font-size:.93rem;line-height:1.55}
+.inst-actions{display:flex;gap:10px;padding:0 16px 16px;justify-content:flex-end}
+.inst-go{flex:1}
+@media(prefers-reduced-motion:reduce){.install-popup{transition:none}}
+@media print{.install-popup{display:none!important}}
+
+/* ===== Video SEO tool ===== */
+.tag-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.tag-btn{width:100%;display:grid;grid-template-columns:1fr auto;grid-template-areas:"n v" "r r";gap:2px 10px;align-items:center;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;font:inherit;color:var(--ink);transition:border-color .15s,background .15s}
+.tag-btn:hover{border-color:var(--emerald);background:var(--emerald-soft)}
+.tag-btn.copied{background:var(--good-bg);border-color:var(--emerald)}
+.tag-btn.copied .tag-name::after{content:" ✓ copied";color:var(--emerald-dark);font-weight:700;font-size:.8rem}
+.tag-name{grid-area:n;font-weight:600;word-break:break-word}
+.vol{grid-area:v;font-size:.74rem;font-weight:800;border-radius:999px;padding:2px 10px;letter-spacing:.04em;text-transform:uppercase}
+.vol-high{background:#d9f2e6;color:#0a4a36}.vol-medium{background:#fff1cf;color:#7a5200}.vol-low{background:#e6ecf2;color:#35506e}
+.vol-range{grid-area:r;font-size:.8rem;color:var(--muted)}
+
+/* ===== Tool intro, Related Tools, 404 ===== */
+.tool-intro{max-width:820px;margin:0 0 22px;font-size:1.05rem;line-height:1.7;color:var(--ink)}
+.related{margin:34px 0 10px}
+.related h2{margin:0 0 14px;font-size:1.35rem;color:var(--slate-dark)}
+.related-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.related-link{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.related-link:hover,.related-link:focus-visible{border-color:var(--emerald);box-shadow:0 6px 18px rgba(7,79,57,.12)}
+.related-ico{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--emerald-soft);color:var(--emerald-dark)}
+.related-link strong{display:block;color:var(--emerald-dark);margin-bottom:2px}
+.related-link small{display:block;font-size:.92rem;color:var(--muted);line-height:1.5}
+.hero .err-code,.err-code{font-size:clamp(3.5rem,14vw,6.5rem);font-weight:800;line-height:1;margin:0 0 6px;color:#f2b705;letter-spacing:.04em}
+@media print{.related{display:none}}

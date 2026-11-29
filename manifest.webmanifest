@@ -1,0 +1,87 @@
+{
+  "id": "/",
+  "name": "NoorTools – Islamic & Productivity Tools",
+  "short_name": "NoorTools",
+  "description": "Free, privacy-first Zakat calculator, Hijri date converter, invoice, PDF, Excel and video SEO tools.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#074f39",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "utilities",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Zakat Calculator & Sadaqah Che",
+      "short_name": "Zakat Calcul",
+      "url": "/zakat-calculator.html",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Scientific Calculator with Fin",
+      "short_name": "Scientific C",
+      "url": "/scientific-calculator.html",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Hijri Date Converter",
+      "short_name": "Hijri Date C",
+      "url": "/hijri-date-converter.html",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Invoice Generator",
+      "short_name": "Invoice Gene",
+      "url": "/invoice-generator.html",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

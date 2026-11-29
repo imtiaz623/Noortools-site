@@ -4,18 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PDF to Text Converter – Word, Excel, CSV | NoorTools</title>
-<meta name="description" content="Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded.">
+<meta name="description" content="Extract text from a PDF in your browser. Copy it or download as TXT, Word (.doc), Excel (.xlsx) or CSV. Your PDF is never uploaded to any server.">
 <meta name="keywords" content="PDF to text, extract text from PDF, PDF to Word, PDF to CSV, PDF text extractor, PDF.js">
 <meta name="author" content="Imtiaz Ali">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://noortools.site/pdf-to-text.html">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NoorTools">
 <meta name="theme-color" content="#074f39">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NoorTools">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="PDF to Text Converter – Word, Excel, CSV | NoorTools">
-<meta property="og:description" content="Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded.">
+<meta property="og:description" content="Extract text from a PDF in your browser. Copy it or download as TXT, Word (.doc), Excel (.xlsx) or CSV. Your PDF is never uploaded to any server.">
 <meta property="og:url" content="https://noortools.site/pdf-to-text.html">
 <meta property="og:image" content="https://noortools.site/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,12 +30,15 @@
 <meta property="og:image:alt" content="NoorTools – free Islamic and productivity tools">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PDF to Text Converter – Word, Excel, CSV | NoorTools">
-<meta name="twitter:description" content="Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded.">
+<meta name="twitter:description" content="Extract text from a PDF in your browser. Copy it or download as TXT, Word (.doc), Excel (.xlsx) or CSV. Your PDF is never uploaded to any server.">
 <meta name="twitter:image" content="https://noortools.site/og-image.png">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<meta name="google-adsense-account" content="ca-pub-5125432512822562">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5125432512822562" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The PDF is processed locally in your browser. Neither the file nor the extracted text is sent to any server."}}, {"@type": "Question", "name": "Why does the tool say no text was found?", "acceptedAnswer": {"@type": "Answer", "text": "The PDF is probably a scan or an image-only document. Those pages contain pictures of words rather than text, so you would need OCR software to convert them."}}, {"@type": "Question", "name": "Can it extract tables?", "acceptedAnswer": {"@type": "Answer", "text": "It detects columns by looking for wide gaps between text on the same line, which works well for simple tables in text-based PDFs. Complicated tables with merged cells may need manual clean-up in Excel."}}, {"@type": "Question", "name": "Will the Word file keep my formatting?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Word download contains the extracted text only. Fonts, images and exact layout from the PDF are not carried over."}}, {"@type": "Question", "name": "Can I open a password-protected PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Remove the password using the program that created the file or a trusted PDF viewer, then try again."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF to Text & Word/Excel Data Extractor", "url": "https://noortools.site/pdf-to-text.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Extract text from PDF files with PDF.js. Copy the text, or download it as TXT, Word (.doc), Excel (.xlsx) or CSV. Runs in your browser – your PDF is never uploaded."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://noortools.site/"}, {"@type": "ListItem", "position": 2, "name": "PDF to Text", "item": "https://noortools.site/pdf-to-text.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF to Text Converter – Word, Excel & CSV", "url": "https://noortools.site/pdf-to-text.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Extract text from a PDF in your browser. Copy it or download as TXT, Word (.doc), Excel (.xlsx) or CSV. Your PDF is never uploaded to any server."}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +50,7 @@
       <a href="index.html">Home</a>
       <div class="dropdown">
         <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
-        <div class="dd-menu"><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a><a href="scientific-calculator.html">Scientific & Financial Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html" aria-current="page">PDF to Text / Word / Excel</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a></div>
+        <div class="dd-menu"><a href="zakat-calculator.html">Zakat Calculator</a><a href="scientific-calculator.html">Scientific Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a><a href="invoice-generator.html">Invoice Generator</a><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html" aria-current="page">PDF to Text</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a><a href="video-seo-generator.html">Video SEO Generator</a></div>
       </div>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
@@ -50,8 +60,8 @@
 <main id="main">
 <section class="hero small">
   <div class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › PDF to Text / Word / Excel</nav>
-    <div class="tool-hero"><span class="tool-hero-ico" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 15h6M9 18h4"/></svg></span><div><h1>PDF to Text &amp; Word/Excel Data Extractor</h1>
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › <span aria-current="page">PDF to Text</span></nav>
+    <div class="tool-hero"><span class="tool-hero-ico" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 15h6M9 18h4"/></svg></span><div><h1>PDF to Text Converter – Word, Excel &amp; CSV</h1>
     <p>Pull the text out of any text-based PDF, copy it, or export structured rows to TXT, Word, Excel or CSV – privately, in your browser.</p></div></div>
   </div>
 </section>
@@ -95,6 +105,7 @@
 <article class="guide">
   <h2>About the PDF to Text and Word/Excel extractor</h2>
   <p>PDF files are great for sharing but awkward for editing. If you need the words from a report, an article, a statement or a form, copying them by hand is slow and error-prone. This tool reads a PDF, pulls out the text on every page, and lets you copy it, save it as a plain text file or a Word-compatible document, or export table-like rows to Excel or CSV. It works entirely in your browser using the trusted PDF.js library from Mozilla.</p>
+  <p>Related document tasks: combine photos into a PDF first with <a href="image-to-pdf.html">Image to PDF</a> (note that image-only PDFs have no selectable text to extract), or use <a href="pdf-to-excel.html">PDF to Excel</a> when your PDF is mainly a table of figures.</p>
 
   <h3>How to extract text, step by step</h3>
   <ol>
@@ -128,6 +139,7 @@
   </section>
 </article>
 
+<section class="related" aria-labelledby="related-h"><h2 id="related-h">Related Tools</h2><ul class="related-list"><li><a class="related-link" href="image-to-pdf.html"><span class="related-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg></span><span><strong>Image to PDF</strong><small>Combine JPG, PNG or WebP images into one PDF.</small></span></a></li><li><a class="related-link" href="pdf-to-excel.html"><span class="related-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V11M10 20V4M16 20v-7M2 20h20"/></svg></span><span><strong>PDF to Excel</strong><small>Convert table-like data in a PDF into an Excel spreadsheet.</small></span></a></li></ul></section>
 <!-- AdSense Ad Slot -->
 <aside class="ad-slot" aria-label="Advertisement">
   <!-- Paste your ad unit code here after AdSense approval.
@@ -143,13 +155,14 @@
         <a class="brand foot-brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
         <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
       </div>
-      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat & Sadaqah Calculator</a></li><li><a href="scientific-calculator.html">Scientific & Financial Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text / Word / Excel</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li></ul></div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat Calculator</a></li><li><a href="scientific-calculator.html">Scientific Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li><li><a href="video-seo-generator.html">Video SEO Generator</a></li></ul></div>
       <div>
         <h3>Company &amp; Legal</h3>
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact Us</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="privacy-policy.html#privacy-choices">Privacy Choices</a></li>
           <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
         </ul>
       </div>
@@ -166,8 +179,9 @@
   </div>
 </footer>
 <script src="js/common.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script src="js/pwa.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" crossorigin="anonymous" defer></script>
 <script src="js/pdf-extract.js" defer></script>
 <script src="js/pdf-to-text.js" defer></script>
 </body>
