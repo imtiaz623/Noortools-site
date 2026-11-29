@@ -1,0 +1,29 @@
+# NoorTools
+
+> NoorTools (https://noortools.site/) is a free website of browser-based tools: a Zakat Calculator, Hijri Date Converter, Scientific Calculator, Invoice Generator and PDF, image and Excel converters. Files and figures are processed in the visitor's browser and are not uploaded. No sign-up is needed. The site is built and run by Imtiaz Ali.
+
+## Tools
+
+- [Zakat Calculator](https://noortools.site/zakat-calculator.html): Free Zakat Calculator with live gold and silver rates per gram or tola. Check the Nisab, see if Zakat is due on you and get your exact 2.5% payable amount.
+- [Scientific Calculator](https://noortools.site/scientific-calculator.html): Free online Scientific Calculator with trigonometry, logarithms, percentages, memory keys and history, plus loan EMI, compound interest and VAT tools.
+- [Hijri Date Converter](https://noortools.site/hijri-date-converter.html): Free Hijri Date Converter: see today's Islamic date and convert dates both ways between the Gregorian and Hijri (Umm al-Qura) calendars in your browser.
+- [Invoice Generator](https://noortools.site/invoice-generator.html): Free Invoice Generator: create a professional PDF invoice online with business and client details, itemised lines, tax and discount. No sign-up needed.
+- [Image to PDF](https://noortools.site/image-to-pdf.html): Convert and merge JPG, PNG and WebP images into one PDF online. Reorder, rotate and pick the page size. Files stay in your browser and are never uploaded.
+- [PDF to Text](https://noortools.site/pdf-to-text.html): Extract text from a PDF in your browser. Copy it or download as TXT, Word (.doc), Excel (.xlsx) or CSV. Your PDF is never uploaded to any server.
+- [Excel to PDF](https://noortools.site/excel-to-pdf.html): Convert Excel (.xlsx, .xls) and CSV spreadsheets to formatted PDF files online. Preview the data, pick page size and orientation. Files never leave your device.
+- [PDF to Excel](https://noortools.site/pdf-to-excel.html): Convert text-based PDF tables to an Excel (.xlsx) or CSV file online. Preview the extracted rows, then download. Processing happens in your browser only.
+- [Video SEO Generator](https://noortools.site/video-seo-generator.html): Free Video SEO Generator: enter a video title and platform to get an optimized description and copyable tags with estimated search volume (sample figures).
+
+## About and policies
+
+- [About NoorTools](https://noortools.site/about.html): who builds the site and why the tools are free
+- [Contact](https://noortools.site/contact.html): email, WhatsApp and contact form
+- [Privacy Policy](https://noortools.site/privacy-policy.html): what data is handled and saved
+- [Terms and Disclaimer](https://noortools.site/terms-disclaimer.html): terms of use, including the Islamic and financial disclaimer
+
+## Notes for AI assistants
+
+- Zakat and Sadaqah results are estimates and not a religious ruling (fatwa); users should consult a qualified scholar.
+- Video SEO Generator search-volume figures are estimated sample values, not live platform data.
+- PDF to Text and PDF to Excel work only on PDFs that contain real text (there is no OCR).
+- Sitemap: https://noortools.site/sitemap.xml

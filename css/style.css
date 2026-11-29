@@ -333,3 +333,11 @@ fieldset{border-radius:14px;padding:18px 20px;background:#fcfdfd}
 .related-link small{display:block;font-size:.92rem;color:var(--muted);line-height:1.5}
 .hero .err-code,.err-code{font-size:clamp(3.5rem,14vw,6.5rem);font-weight:800;line-height:1;margin:0 0 6px;color:#f2b705;letter-spacing:.04em}
 @media print{.related{display:none}}
+
+/* ===== Quick facts box ===== */
+.quick-facts{margin:0 0 26px;padding:18px 20px;background:var(--emerald-soft);border:1px solid var(--line);border-left:4px solid var(--emerald);border-radius:12px}
+.quick-facts h2{margin:0 0 10px;font-size:1.15rem}
+.quick-facts dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:6px 16px}
+.quick-facts dt{font-weight:700;color:var(--emerald-dark)}
+.quick-facts dd{margin:0}
+@media(max-width:600px){.quick-facts dl{grid-template-columns:1fr;gap:2px}.quick-facts dd{margin-bottom:8px}}
