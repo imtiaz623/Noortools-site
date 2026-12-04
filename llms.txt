@@ -1,6 +1,6 @@
 # NoorTools
 
-> NoorTools (https://noortools.site/) is a free website of browser-based tools: a Zakat Calculator, Hijri Date Converter, Scientific Calculator, Invoice Generator and PDF, image and Excel converters. Files and figures are processed in the visitor's browser and are not uploaded. No sign-up is needed. The site is built and run by Imtiaz Ali.
+> NoorTools (https://noortools.site/) is a free website of browser-based tools: a Zakat Calculator, Hijri Date Converter, Scientific Calculator, Invoice Generator, Salary Slip Generator, ATS CV Builder, Image Compressor, WhatsApp Link & QR Code Generator and PDF, image and Excel converters, plus written how-to guides. Files and figures are processed in the visitor's browser and are not uploaded. No sign-up is needed. The site is built and run by Imtiaz Ali.
 
 ## Tools
 
@@ -13,6 +13,20 @@
 - [Excel to PDF](https://noortools.site/excel-to-pdf.html): Convert Excel (.xlsx, .xls) and CSV spreadsheets to formatted PDF files online. Preview the data, pick page size and orientation. Files never leave your device.
 - [PDF to Excel](https://noortools.site/pdf-to-excel.html): Convert text-based PDF tables to an Excel (.xlsx) or CSV file online. Preview the extracted rows, then download. Processing happens in your browser only.
 - [Video SEO Generator](https://noortools.site/video-seo-generator.html): Free Video SEO Generator: enter a video title and platform to get an optimized description and copyable tags with estimated search volume (sample figures).
+- [Image Compressor](https://noortools.site/image-compressor.html): Free Image Compressor: shrink JPG, PNG and WebP photos to a target size in KB, such as 100 KB or 200 KB. Works in your browser and never uploads your files.
+- [ATS CV Builder](https://noortools.site/cv-builder.html): Build an ATS-friendly CV with a live preview and a health checklist, then download a clean, text-based PDF. Free, no sign-up, and nothing is uploaded.
+- [Salary Slip Generator](https://noortools.site/salary-slip-generator.html): Create a salary slip with allowances, overtime and deductions, see net pay in words, and download a PDF. Free, no sign-up, and calculated in your browser.
+- [WhatsApp & QR Generator](https://noortools.site/whatsapp-qr-generator.html): Create a WhatsApp click-to-chat link with a pre-filled message and a QR code you can download as PNG or SVG. Free, private and made in your browser.
+
+## Guides
+
+- [All guides](https://noortools.site/guides.html): index of how-to articles
+- [How to Calculate Zakat on Cash, Gold, Silver and Business Assets](https://noortools.site/guide-how-to-calculate-zakat.html): A clear, step-by-step guide to calculating Zakat: who must pay, how Nisab works, which assets count, what debts to deduct and a worked example.
+- [How to Reduce Image Size in KB for Forms, Portals and Uploads](https://noortools.site/guide-how-to-compress-images-for-upload.html): Learn how to reduce a photo to a target size in KB for job, visa and exam forms without making it blurry, with practical settings and examples.
+- [How to Make Smaller PDF Files for Email and Online Uploads](https://noortools.site/guide-how-to-make-smaller-pdf-files.html): Practical ways to create smaller, cleaner PDFs from photos, scans and spreadsheets, with size limits, settings and a worked example.
+- [ATS-Friendly CV Guide: Format, Wording and Examples](https://noortools.site/guide-ats-friendly-cv-guide.html): What an applicant tracking system really does, how to format a clean CV, write results-focused bullet points and tailor your CV to each job.
+- [WhatsApp Click-to-Chat Links and QR Codes: A Practical Guide](https://noortools.site/guide-whatsapp-link-and-qr-code-guide.html): How to write a correct wa.me link, add a pre-filled message and create a QR code that scans reliably on print and screen.
+- [Invoice and Salary Slip Guide: Layout, Overtime and Examples](https://noortools.site/guide-invoice-and-salary-slip-guide.html): What a professional invoice and salary slip should contain, how overtime is calculated, and two worked examples you can follow.
 
 ## About and policies
 

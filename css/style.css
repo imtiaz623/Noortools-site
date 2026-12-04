@@ -82,7 +82,7 @@ main{display:block}
 /* Forms */
 label{display:block;font-weight:600;font-size:.95rem;margin-bottom:5px;color:var(--slate-dark)}
 .hint{font-weight:400;color:var(--muted);font-size:.85rem}
-input[type=text],input[type=number],input[type=email],input[type=date],input[type=file],select,textarea{width:100%;padding:10px 12px;border:1px solid #b9c5d0;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+input[type=text],input[type=number],input[type=email],input[type=tel],input[type=url],input[type=date],input[type=file],select,textarea{width:100%;padding:10px 12px;border:1px solid #b9c5d0;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
 textarea{resize:vertical;min-height:110px}
 input:focus,select:focus,textarea:focus{border-color:var(--emerald);outline:2px solid rgba(11,110,79,.25)}
 .form-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
@@ -263,7 +263,7 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.012em;font-weight:800}
 .guide h2{font-size:1.65rem}
 .guide h3{margin-top:28px}
 .guide p,.guide li,.prose p,.prose li{font-size:1.02rem}
-input[type=text],input[type=number],input[type=email],input[type=date],input[type=file],select,textarea{padding:11px 13px;border-radius:11px;transition:border-color .15s,box-shadow .15s}
+input[type=text],input[type=number],input[type=email],input[type=tel],input[type=url],input[type=date],input[type=file],select,textarea{padding:11px 13px;border-radius:11px;transition:border-color .15s,box-shadow .15s}
 input:focus,select:focus,textarea:focus{outline:0;border-color:var(--emerald);box-shadow:0 0 0 4px var(--ring)}
 fieldset{border-radius:14px;padding:18px 20px;background:#fcfdfd}
 .stats-strip{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:20px}
@@ -373,3 +373,67 @@ fieldset{border-radius:14px;padding:18px 20px;background:#fcfdfd}
 .table-wrap{max-width:100%}
 .table-wrap,.card,.container.page>*{min-width:0}
 .table-wrap{position:relative}
+
+/* ---- Guides, breadcrumbs, article pages ---- */
+.lead-intro{font-size:1.15rem;color:var(--slate-dark);border-left:4px solid var(--emerald);padding:4px 0 4px 16px;margin:0 0 22px}
+.article{padding:36px 34px}
+.article h2{margin-top:34px}
+.article h2:first-of-type{margin-top:8px}
+.article .faq h2{margin-top:30px}
+.byline{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+.crumbs{font-size:.92rem;margin:0 0 10px;color:rgba(255,255,255,.85)}
+.crumbs a{color:#fff}
+.guide-grid{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.guide-tag{display:inline-block;align-self:flex-start;background:var(--slate-soft);color:var(--slate-dark);font-size:.8rem;font-weight:600;border-radius:999px;padding:2px 12px;position:relative;z-index:1}
+.guide-card .gh{margin:4px 0 0;font-size:1.12rem;color:var(--slate-dark);position:relative;z-index:1}
+.more-guides{padding-left:20px;margin:0 0 10px}
+.more-guides li{margin-bottom:6px}
+.nav-wrap .site-nav{flex-wrap:wrap}
+
+/* ---- Image Compressor ---- */
+.ic-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.ic-item{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ic-name{font-weight:600;word-break:break-all;flex:1 1 220px}
+.ic-meta{color:var(--muted);font-size:.9rem;flex:1 1 100%;order:3}
+.ic-sizes{font-size:.95rem;color:var(--slate-dark)}
+.ic-note{display:inline-block;font-size:.85rem;border-radius:999px;padding:1px 10px;margin-left:6px}
+.ic-note.ok{background:var(--good-bg);color:#0a4a36}
+.ic-note.warn{background:var(--warn-bg);color:var(--warn)}
+.ic-acts{display:flex;gap:8px;flex-wrap:wrap}
+
+/* ---- Salary slip ---- */
+.ss-rows{display:grid;gap:10px;margin:8px 0}
+.ss-row{display:grid;grid-template-columns:1fr 150px auto;gap:8px;align-items:center}
+.ss-row input{width:100%}
+.ss-amt{font-weight:700;color:var(--emerald-dark)}
+.ss-lab{color:var(--muted)}
+@media (max-width:560px){.ss-row{grid-template-columns:1fr 110px auto}}
+
+/* ---- CV builder ---- */
+.cv-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:900px){.cv-layout{grid-template-columns:1fr}}
+.cv-h{margin:22px 0 8px;font-size:1.1rem;color:var(--emerald-dark);border-bottom:1px solid var(--line);padding-bottom:4px}
+.cv-entry{border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;background:#fbfdfc;display:grid;gap:10px}
+.cv-entry input,.cv-entry textarea{width:100%}
+.cv-side{position:sticky;top:84px;display:grid;gap:16px}
+@media (max-width:900px){.cv-side{position:static}}
+.cv-check{list-style:none;margin:8px 0 0;padding:0}
+.cv-check li{padding:4px 0 4px 26px;position:relative;font-size:.95rem}
+.cv-check li.ok::before{content:"✓";position:absolute;left:0;color:var(--emerald);font-weight:700}
+.cv-check li.todo::before{content:"○";position:absolute;left:0;color:var(--warn);font-weight:700}
+.cv-preview{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;font-family:Arial,Helvetica,sans-serif;font-size:.85rem;line-height:1.45;color:#111;max-height:560px;overflow:auto;word-wrap:break-word}
+.cvp-name{font-size:1.35rem;font-weight:700;margin:0}
+.cvp-title{margin:0 0 2px;color:#333}
+.cvp-contact{margin:0 0 8px;color:#444;font-size:.8rem}
+.cvp-row{display:flex;justify-content:space-between;gap:10px;font-weight:700;margin-top:8px}
+.cvp-sub{color:#333;margin:0}
+
+/* ---- QR generator ---- */
+.qr-box{display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0;overflow:auto}
+.qr-box canvas{max-width:100%;height:auto}
+
+/* Long URLs and code must wrap on small screens */
+.guide a,.guide code,.prose a,.prose code,.page a{overflow-wrap:anywhere}
+.guides-intro{max-width:80ch;margin:28px 0 20px}
+.guides-intro p{font-size:1.05rem;margin:0}
+.guide-grid{margin-top:8px}
