@@ -31,7 +31,7 @@
 ## About and policies
 
 - [About NoorTools](https://noortools.site/about.html): who builds the site and why the tools are free
-- [Contact](https://noortools.site/contact.html): email, WhatsApp and contact form
+- [Contact](https://noortools.site/contact.html): email, phone and WhatsApp
 - [Privacy Policy](https://noortools.site/privacy-policy.html): what data is handled and saved
 - [Terms and Disclaimer](https://noortools.site/terms-disclaimer.html): terms of use, including the Islamic and financial disclaimer
 
