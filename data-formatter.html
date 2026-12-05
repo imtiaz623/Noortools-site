@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSON Formatter, CSV to JSON Converter &amp; List Cleaner | NoorTools</title>
+<meta name="description" content="Format and validate JSON, convert CSV to JSON and JSON to CSV, and clean plain lists by trimming, removing duplicates and sorting. Free, private, in your browser.">
+<meta name="keywords" content="JSON formatter, JSON validator, CSV to JSON converter, JSON to CSV, minify JSON, remove duplicates from list, comma separated list converter">
+<meta name="author" content="Imtiaz Ali">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://noortools.site/data-formatter.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NoorTools">
+<meta name="theme-color" content="#074f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoorTools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="JSON Formatter, CSV to JSON Converter &amp; List Cleaner | NoorTools">
+<meta property="og:description" content="Format and validate JSON, convert CSV to JSON and JSON to CSV, and clean plain lists by trimming, removing duplicates and sorting. Free, private, in your browser.">
+<meta property="og:url" content="https://noortools.site/data-formatter.html">
+<meta property="og:image" content="https://noortools.site/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NoorTools – free Islamic and productivity tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JSON Formatter, CSV to JSON Converter &amp; List Cleaner | NoorTools">
+<meta name="twitter:description" content="Format and validate JSON, convert CSV to JSON and JSON to CSV, and clean plain lists by trimming, removing duplicates and sorting. Free, private, in your browser.">
+<meta name="twitter:image" content="https://noortools.site/og-image.png">
+<link rel="stylesheet" href="css/style.css">
+<meta name="google-adsense-account" content="ca-pub-5125432512822562">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5125432512822562" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0LZ4GZGHVD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-0LZ4GZGHVD");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is JSON?", "acceptedAnswer": {"@type": "Answer", "text": "JSON is a text format for structured data that uses curly braces for objects and square brackets for lists. Many websites and apps use it to exchange data."}}, {"@type": "Question", "name": "Why does my JSON fail to validate?", "acceptedAnswer": {"@type": "Answer", "text": "Common causes are single quotes, trailing commas, comments, unquoted keys and missing brackets. The error message shows the position."}}, {"@type": "Question", "name": "How is nested JSON shown in CSV?", "acceptedAnswer": {"@type": "Answer", "text": "Nested objects and lists are written into the cell as JSON text, because CSV has no way to represent nesting."}}, {"@type": "Question", "name": "Does the CSV converter handle commas inside quotes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A field wrapped in double quotes can contain commas, line breaks and doubled quotes."}}, {"@type": "Question", "name": "Is there a size limit?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed limit, but very large files can be slow on phones. For several megabytes, use a computer."}}, {"@type": "Question", "name": "Is my data sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. All processing happens in your browser."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://noortools.site/"}, {"@type": "ListItem", "position": 2, "name": "JSON & CSV Formatter", "item": "https://noortools.site/data-formatter.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON, CSV & Plain List Cleaner / Formatter", "url": "https://noortools.site/data-formatter.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Format and validate JSON, convert CSV to JSON and JSON to CSV, and clean plain lists by trimming, removing duplicates and sorting. Free, private, in your browser.", "@id": "https://noortools.site/data-formatter.html#webapp", "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "inLanguage": "en", "publisher": {"@id": "https://noortools.site/#organization"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tools ▾</button>
+        <div class="dd-menu"><span class="dd-head">Freelancer & business</span><a href="invoice-generator.html">Invoice Generator</a><a href="cv-builder.html">ATS CV Builder</a><a href="salary-slip-generator.html">Salary Slip Generator</a><a href="quotation-generator.html">Quotation Generator</a><a href="hourly-rate-calculator.html">Hourly Rate Calculator</a><a href="profit-margin-calculator.html">Profit Margin Calculator</a><a href="invoice-receipt-helper.html">Payment Receipt Helper</a><a href="proposal-generator.html">Proposal Generator</a><a href="currency-converter.html">Currency Converter</a><a href="late-payment-reminder.html">Late Payment Reminder</a><a href="platform-fee-calculator.html">Freelance Fee Calculator</a><span class="dd-head">Planning & clients</span><a href="timezone-converter.html">Time Zone Converter</a><a href="milestone-planner.html">Milestone Planner</a><a href="scope-checklist.html">Scope Checklist Maker</a><a href="client-brief-tool.html">Client Brief Builder</a><span class="dd-head">Images & design</span><a href="image-compressor.html">Image Compressor</a><a href="background-remover.html">Background Remover</a><a href="image-resizer.html">Image Resizer</a><a href="color-palette-tool.html">Color Palette Tool</a><a href="aspect-ratio-calculator.html">Aspect Ratio Calculator</a><span class="dd-head">Documents & PDF</span><a href="image-to-pdf.html">Image to PDF</a><a href="pdf-to-text.html">PDF to Text</a><a href="excel-to-pdf.html">Excel to PDF</a><a href="pdf-to-excel.html">PDF to Excel</a><span class="dd-head">Writing & data</span><a href="video-seo-generator.html">Video SEO Generator</a><a href="word-counter.html">Word Counter</a><a href="text-formatter.html">Text Case Converter</a><a href="data-formatter.html" aria-current="page">JSON & CSV Formatter</a><a href="lorem-clean-placeholder.html">Placeholder Text Generator</a><span class="dd-head">Web & security</span><a href="whatsapp-qr-generator.html">WhatsApp & QR Generator</a><a href="qr-barcode-generator.html">QR & Barcode Generator</a><a href="password-generator.html">Password Generator</a><span class="dd-head">Islamic & calculators</span><a href="zakat-calculator.html">Zakat Calculator</a><a href="scientific-calculator.html">Scientific Calculator</a><a href="hijri-date-converter.html">Hijri Date Converter</a></div>
+      </div>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero small">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="color:#cfe3da"><a href="index.html" style="color:#cfe3da">Home</a> › <span aria-current="page">JSON &amp; CSV Formatter</span></nav>
+    <div class="tool-hero"><span class="tool-hero-ico" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4c-2 0-3 1-3 3v2c0 1.5-.7 2.5-2 3 1.3.5 2 1.5 2 3v2c0 2 1 3 3 3M16 4c2 0 3 1 3 3v2c0 1.5.7 2.5 2 3-1.3.5-2 1.5-2 3v2c0 2-1 3-3 3"/></svg></span><div><h1>JSON, CSV &amp; Plain List Cleaner / Formatter</h1>
+    <p>Paste your data, choose what you want and copy the result. Validate and beautify JSON, switch between CSV and JSON, or tidy a plain list.</p></div></div>
+  </div>
+</section>
+<div class="container page">
+<section class="card" aria-labelledby="df-title">
+  <h2 id="df-title" style="margin-top:0;color:var(--slate-dark)">Paste your data</h2>
+  <p class="privacy-note">🔒 Your data stays in your browser.</p>
+  <div class="form-grid">
+    <div class="field"><label for="df-mode">What do you want to do?</label><select id="df-mode"><option value="json-pretty">JSON – beautify (pretty print)</option><option value="json-min">JSON – minify</option><option value="csv2json">CSV to JSON</option><option value="json2csv">JSON (list of objects) to CSV</option><option value="list-clean">List – trim, remove blanks and duplicates, sort</option><option value="list2csv">List (one item per line) to comma-separated</option><option value="csv2list">Comma-separated to list (one per line)</option></select></div>
+    <div class="field"><label for="df-indent">JSON indent</label><select id="df-indent"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="tab">Tab</option></select></div>
+  </div>
+  <div class="field"><label for="df-in">Input</label><textarea id="df-in" class="output" spellcheck="false" style="min-height:180px" placeholder='{"name":"Ali","skills":["design","excel"]}'></textarea></div>
+  <div class="btn-row"><button type="button" class="btn" id="df-go">Convert</button><button type="button" class="btn ghost" id="df-sample">Insert sample</button><button type="button" class="btn ghost" id="df-clear">Clear</button></div>
+  <div id="df-status" hidden></div>
+  <div class="field" style="margin-top:14px"><label for="df-out">Result</label><textarea id="df-out" class="output" spellcheck="false" readonly style="min-height:200px"></textarea></div>
+  <div class="btn-row"><button type="button" class="btn" id="df-copy">Copy result</button><button type="button" class="btn ghost" id="df-dl">Download file</button></div>
+</section>
+
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your ad unit code here after AdSense approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+<article class="guide">
+  <section class="quick-facts" aria-label="Quick facts"><h2>Quick facts</h2><dl><dt>What it does</dt><dd>Formats and validates JSON, converts between CSV and JSON, and cleans plain lists by trimming, deduplicating and sorting.</dd><dt>Best for</dt><dd>Developers, analysts, shop owners and students who handle exported data, API responses or long lists.</dd><dt>Cost</dt><dd>Free, with no sign-up.</dd></dl></section>
+  <section class="tool-visual" aria-label="How this tool works"><figure class="tool-fig"><img class="tool-img" src="img/data-formatter.svg" width="640" height="400" alt="Data Formatter preview showing messy JSON, CSV and list inputs turning into clean formatted output" loading="lazy" decoding="async"><figcaption>Preview: how the JSON &amp; CSV Formatter works.</figcaption></figure><div class="info-grid"><div class="info-card"><h3><svg class="mini-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17l-6.1 3.6 1.4-6.8L2.2 9.1l6.9-.8z"/></svg> Key features</h3><ul><li>Beautify, minify and validate JSON</li><li>CSV to JSON and JSON to CSV</li><li>Clean lists: trim, deduplicate and sort</li><li>Download or copy the result</li></ul></div><div class="info-card"><h3><svg class="mini-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 6h2v2H4zM9 6h11v2H9zM4 11h2v2H4zM9 11h11v2H9zM4 16h2v2H4zM9 16h11v2H9z"/></svg> Quick steps</h3><ol><li>Paste your data and pick an action.</li><li>Press Convert and read any error message.</li><li>Copy or download the result.</li></ol></div><div class="info-card"><h3><svg class="mini-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/></svg> Privacy &amp; security</h3><p>Your data is processed in your browser and is never uploaded.</p></div><div class="info-card"><h3><svg class="mini-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2zm0-8h-2V7h2z"/></svg> Good to know</h3><p>The CSV parser handles quoted fields and commas inside quotes. Very large files may be slow on phones.</p></div></div></section>
+    <h2>About the JSON &amp; CSV Formatter</h2>
+  <p>Data rarely arrives in the shape you need. An API returns JSON squashed into a single line. A spreadsheet exports to CSV when a tool wants JSON. A supplier sends a list of codes with blank rows and repeats. Fixing these by hand is dull and error-prone, but a few clear steps handle most cases.</p>
+  <p>The JSON, CSV and List Formatter does the common conversions in your browser. It beautifies JSON so you can read it, minifies it to save space, and shows a clear error if something is wrong, such as a missing quote or a stray comma. It converts a CSV table to JSON objects and back, and it cleans plain lists by trimming spaces, removing blanks and duplicates and sorting.</p>
+  
+  <h3>How to use it</h3>
+  <ol><li>Choose an action from the list, such as "JSON – beautify" or "CSV to JSON".</li><li>Paste your data into the Input box. The sample button inserts an example for the chosen action.</li><li>Press <strong>Convert</strong>. If your JSON is invalid, a message explains where the problem is.</li><li>For CSV, the first row is treated as column names. Quoted fields with commas are handled.</li><li>Copy the result or download it as a file.</li></ol>
+  <h3>Practical examples</h3>
+  <p>A developer pastes {"name":"Ali","skills":["design","excel"]} on one line and chooses beautify. The tool prints it across several lines with indentation, making it easy to see that skills is a list.</p>
+  <p>A shop owner has a CSV with columns name, price and stock. Choosing CSV to JSON produces an array of three objects, one per row, which she can import into an app. Going the other way, a JSON array of objects becomes CSV with a header row built from all keys.</p>
+  
+  
+  <h3>Tips for better results</h3>
+  <ul><li>If the JSON error says "Unexpected token", look just before the position given. Missing commas and single quotes instead of double quotes are the usual causes.</li><li>Remove personal or secret data before pasting into any online tool, even one that works locally.</li><li>For CSV exported from a spreadsheet in some countries, the separator may be a semicolon. Replace it with commas first.</li><li>Always open the converted file in a spreadsheet or editor to confirm the columns match.</li><li>Back up your original data before you transform it.</li></ul>
+  <section class="faq" aria-labelledby="data-formatter-faq">
+    <h2 id="data-formatter-faq">Frequently asked questions</h2>
+    <details><summary>What is JSON?</summary><p>JSON is a text format for structured data that uses curly braces for objects and square brackets for lists. Many websites and apps use it to exchange data.</p></details>
+    <details><summary>Why does my JSON fail to validate?</summary><p>Common causes are single quotes, trailing commas, comments, unquoted keys and missing brackets. The error message shows the position.</p></details>
+    <details><summary>How is nested JSON shown in CSV?</summary><p>Nested objects and lists are written into the cell as JSON text, because CSV has no way to represent nesting.</p></details>
+    <details><summary>Does the CSV converter handle commas inside quotes?</summary><p>Yes. A field wrapped in double quotes can contain commas, line breaks and doubled quotes.</p></details>
+    <details><summary>Is there a size limit?</summary><p>There is no fixed limit, but very large files can be slow on phones. For several megabytes, use a computer.</p></details>
+    <details><summary>Is my data sent anywhere?</summary><p>No. All processing happens in your browser.</p></details>
+    
+  </section>
+  <p class="disclaimer"><strong>Note:</strong> Always check converted data before you rely on it. Keep the original file in case a conversion does not suit your needs.</p>
+</article>
+
+<section class="related" aria-labelledby="related-h"><h2 id="related-h">Related Tools</h2><ul class="related-list"><li><a class="related-link" href="text-formatter.html"><span class="related-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-7a2 2 0 0 1 4 0v7M16 15h4"/></svg></span><span><strong>Text Case Converter</strong><small>Change case and clean text lines.</small></span></a></li><li><a class="related-link" href="pdf-to-excel.html"><span class="related-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V11M10 20V4M16 20v-7M2 20h20"/></svg></span><span><strong>PDF to Excel</strong><small>Pull a table out of a text-based PDF.</small></span></a></li><li><a class="related-link" href="excel-to-pdf.html"><span class="related-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></span><span><strong>Excel to PDF</strong><small>Turn a spreadsheet into a neat PDF.</small></span></a></li></ul></section>
+<!-- AdSense Ad Slot -->
+<aside class="ad-slot" aria-label="Advertisement">
+  <!-- Paste your ad unit code here after AdSense approval.
+       Keep at least 30px of space between ads and buttons or form controls. -->
+</aside>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="brand foot-brand" href="index.html" aria-label="NoorTools home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6e4f"/><path d="M40 12a21 21 0 1 0 0 40 17 17 0 1 1 0-40z" fill="#fff"/><circle cx="43" cy="22" r="4" fill="#f2b705"/></svg><span>NoorTools</span></a>
+        <p>Free, accurate, privacy-first Islamic and productivity tools for everyday users, students and small businesses. Files are processed in your browser and never uploaded.</p>
+      </div>
+      <div><h3>Tools</h3><ul><li><a href="zakat-calculator.html">Zakat Calculator</a></li><li><a href="scientific-calculator.html">Scientific Calculator</a></li><li><a href="hijri-date-converter.html">Hijri Date Converter</a></li><li><a href="invoice-generator.html">Invoice Generator</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="pdf-to-text.html">PDF to Text</a></li><li><a href="excel-to-pdf.html">Excel to PDF</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li><li><a href="video-seo-generator.html">Video SEO Generator</a></li><li><a href="image-compressor.html">Image Compressor</a></li><li><a href="cv-builder.html">ATS CV Builder</a></li><li><a href="salary-slip-generator.html">Salary Slip Generator</a></li><li><a href="whatsapp-qr-generator.html">WhatsApp & QR Generator</a></li><li><a href="quotation-generator.html">Quotation Generator</a></li><li><a href="hourly-rate-calculator.html">Hourly Rate Calculator</a></li><li><a href="profit-margin-calculator.html">Profit Margin Calculator</a></li><li><a href="invoice-receipt-helper.html">Payment Receipt Helper</a></li><li><a href="background-remover.html">Background Remover</a></li><li><a href="image-resizer.html">Image Resizer</a></li><li><a href="color-palette-tool.html">Color Palette Tool</a></li><li><a href="aspect-ratio-calculator.html">Aspect Ratio Calculator</a></li><li><a href="word-counter.html">Word Counter</a></li><li><a href="text-formatter.html">Text Case Converter</a></li><li><a href="data-formatter.html">JSON & CSV Formatter</a></li><li><a href="lorem-clean-placeholder.html">Placeholder Text Generator</a></li><li><a href="qr-barcode-generator.html">QR & Barcode Generator</a></li><li><a href="password-generator.html">Password Generator</a></li><li><a href="timezone-converter.html">Time Zone Converter</a></li><li><a href="milestone-planner.html">Milestone Planner</a></li><li><a href="scope-checklist.html">Scope Checklist Maker</a></li><li><a href="client-brief-tool.html">Client Brief Builder</a></li><li><a href="proposal-generator.html">Proposal Generator</a></li><li><a href="currency-converter.html">Currency Converter</a></li><li><a href="late-payment-reminder.html">Late Payment Reminder</a></li><li><a href="platform-fee-calculator.html">Freelance Fee Calculator</a></li></ul></div>
+      <div>
+        <h3>Company &amp; Legal</h3>
+        <ul>
+          <li><a href="guides.html">Guides &amp; How-To</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="privacy-policy.html#privacy-choices">Privacy Choices</a></li>
+          <li><a href="terms-disclaimer.html">Terms &amp; Disclaimer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="contact-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg> <a href="https://wa.me/923069348405" target="_blank" rel="noopener noreferrer">WhatsApp: 03069348405</a></li>
+          <li>📞 <a href="tel:+923069348405">Call: 03069348405</a></li>
+          <li>✉️ <a href="mailto:imtiazalee02@gmail.com">imtiazalee02@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span data-year>2026</span> NoorTools. All rights reserved. Zakat and Sadaqah results are estimates for education – consult a qualified scholar for personal rulings.<br><strong>Designed and developed by Imtiaz Ali</strong></p>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/pwa.js" defer></script>
+<script src="js/data-formatter.js" defer></script>
+</body>
+</html>
