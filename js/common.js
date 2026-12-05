@@ -123,5 +123,23 @@
     return false;
   };
 
+  NT.$ = function (id) { return document.getElementById(id); };
+  NT.copy = function (text, btn, done) {
+    function ok() { if (btn) { var t = btn.getAttribute('data-label') || btn.textContent; btn.setAttribute('data-label', t); btn.textContent = done || 'Copied ✓'; setTimeout(function () { btn.textContent = t; }, 1600); } }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(ok, fallback); } else fallback();
+    function fallback() {
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+      document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (e) {} document.body.removeChild(ta);
+    }
+  };
+  NT.debounce = function (fn, ms) { var t; return function () { var a = arguments, c = this; clearTimeout(t); t = setTimeout(function () { fn.apply(c, a); }, ms || 120); }; };
+  NT.loadImage = function (file) {
+    return new Promise(function (res, rej) {
+      var url = URL.createObjectURL(file), im = new Image();
+      im.onload = function () { res({ img: im, url: url }); };
+      im.onerror = function () { URL.revokeObjectURL(url); rej(new Error('This file could not be read as an image.')); };
+      im.src = url;
+    });
+  };
   window.NT = NT;
 })();

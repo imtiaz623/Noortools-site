@@ -437,3 +437,64 @@ fieldset{border-radius:14px;padding:18px 20px;background:#fcfdfd}
 .guides-intro{max-width:80ch;margin:28px 0 20px}
 .guides-intro p{font-size:1.05rem;margin:0}
 .guide-grid{margin-top:8px}
+
+/* ---- Shared styles for the freelancer toolkit ---- */
+.doc-preview{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;overflow-x:auto}
+.doc-title{margin:0 0 12px;letter-spacing:.12em;color:var(--slate-dark);font-size:1.1rem}
+.doc-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-bottom:14px}
+.doc-to span{color:var(--muted);font-size:.85rem}
+.doc-notes{margin-top:14px;font-size:.95rem}
+@media print{
+  body *{visibility:hidden}
+  .print-area,.print-area *{visibility:visible}
+  .print-area{position:absolute;left:0;top:0;width:100%;border:0;padding:0}
+}
+
+/* ---- Images & design tools ---- */
+.bg-stage{margin:14px 0;border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:520px;text-align:center;background-color:#fff;background-image:linear-gradient(45deg,#e8edf0 25%,transparent 25%),linear-gradient(-45deg,#e8edf0 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e8edf0 75%),linear-gradient(-45deg,transparent 75%,#e8edf0 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0}
+.bg-stage canvas{max-width:100%;height:auto;cursor:crosshair;vertical-align:top}
+.check{display:flex;align-items:center;gap:8px;margin:12px 0;font-weight:500}
+.check input{width:auto}
+input[type=range]{width:100%;padding:0}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:12px 0}
+.swatch{border:1px solid rgba(0,0,0,.12);border-radius:12px;padding:30px 8px 10px;font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace;cursor:pointer}
+.contrast-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.contrast-box{border-radius:12px;padding:16px;border:1px solid rgba(0,0,0,.12)}
+.ar-frame-wrap{display:flex;justify-content:center;padding:14px 0}
+.ar-frame{background:var(--emerald-soft);border:2px solid var(--emerald);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--emerald-dark);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--emerald-soft);color:var(--emerald-dark);border-radius:999px;padding:4px 12px;font-size:.92rem}
+.chip b{margin-left:4px;color:var(--slate-dark)}
+.pw-out{background:var(--slate-soft);border-radius:12px;padding:16px;margin:14px 0 8px;overflow-x:auto}
+.pw-text{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.25rem;word-break:break-all;color:var(--slate-dark)}
+.pw-meter{height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.pw-meter div{height:100%;width:0;transition:width .2s}
+fieldset.tz-pick{border:1px solid var(--line);border-radius:12px;margin:14px 0;padding:10px 14px}
+fieldset.tz-pick legend{padding:0 6px;font-weight:600;color:var(--slate-dark)}
+#tz-cities{display:flex;flex-wrap:wrap;gap:6px 18px}
+#tz-cities label{display:flex;align-items:center;gap:6px;font-weight:500}
+#tz-cities input{width:auto}
+.tz-ok{color:#0b6e4f;font-weight:700}.tz-mid{color:#b36b00;font-weight:700}.tz-no{color:#b3261e;font-weight:700}
+.prompt-box{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#fbfdfc}
+.prompt-box summary{cursor:pointer;font-weight:600}
+.rev-row{display:grid;grid-template-columns:34px 1fr 130px auto;gap:8px;align-items:center}
+.rev-row b{color:var(--slate-dark)}
+@media (max-width:560px){.rev-row{grid-template-columns:28px 1fr 100px auto}}
+.mp-row{display:grid;grid-template-columns:1fr 80px 90px auto;gap:8px;align-items:center}
+@media (max-width:560px){.mp-row{grid-template-columns:1fr 64px 70px auto}}
+.doc-preview ul{margin:6px 0 12px;padding-left:20px}
+.doc-preview h5{margin:14px 0 4px;font-size:1rem;color:var(--slate-dark)}
+
+/* ---- CV builder extras ---- */
+.cv-tools{margin:10px 0 18px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfdfc}
+.cv-tools .field{max-width:360px}
+.cvp-upd{color:#666;font-size:.75rem;margin-top:14px}
+@media print{.cv-preview{max-height:none!important;overflow:visible!important;font-size:11pt}}
+
+/* ---- Menu groups, guide images ---- */
+.dd-head{display:block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:10px 12px 4px}
+.dd-menu{max-height:min(75vh,640px);overflow-y:auto}
+.cat-h{margin:26px 0 4px;font-size:1.15rem;color:var(--slate-dark);border-bottom:2px solid var(--emerald-soft);padding-bottom:6px}
+.cat-h:first-child{margin-top:0}
+.guide-banner{display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px}
+.guide-thumb{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:6px;position:relative;z-index:1}
