@@ -499,9 +499,10 @@ fieldset.tz-pick legend{padding:0 6px;font-weight:600;color:var(--slate-dark)}
 .guide-banner{display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px}
 .guide-thumb{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:6px;position:relative;z-index:1}
 
-/* Third-party ad blocks (tool and guide pages only): below the content, fixed-size containers, never over inputs */
-.adx{max-width:760px;margin:10px auto 40px;padding:0 16px;clear:both;text-align:center}
-.adx-unit{margin:0 0 28px;overflow:hidden;max-width:100%}
+/* Third-party ad blocks (tool and guide pages only): after the main content, fixed-size containers, never over inputs */
+.adx{display:block;max-width:760px;margin:24px auto;padding:0;clear:both;text-align:center;overflow:hidden}
+.adx-unit{margin:0 0 24px;overflow:hidden;max-width:100%}
+.adx-unit:last-child{margin-bottom:0}
 .adx-label{margin:0 0 6px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#6b7a74}
 .adx-box{width:300px;height:250px;max-width:100%;margin:0 auto}
 .adx-box iframe{display:block;border:0;width:300px;height:250px;max-width:100%}
