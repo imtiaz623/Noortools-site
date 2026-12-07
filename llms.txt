@@ -39,6 +39,7 @@
 - [Currency Converter](https://noortools.site/currency-converter.html): Convert USD, EUR, GBP, AED, SAR, CAD, AUD and INR to PKR. Uses a live rate when online, lets you type your own bank rate and subtracts withdrawal fees.
 - [Late Payment Reminder](https://noortools.site/late-payment-reminder.html): Write a professional reminder for an unpaid invoice. Choose polite, firm or final, enter the amount and due date and copy an email or WhatsApp message.
 - [Freelance Fee Calculator](https://noortools.site/platform-fee-calculator.html): Calculate what you keep after Fiverr or Upwork fees, withdrawal charges and currency spread. Or enter the amount you want and find the price to quote.
+- [Video Compressor](https://noortools.site/video-compressor.html): Make a video file smaller for WhatsApp, email or upload. Choose a size preset and resolution, compress in your browser and download. Free, private, no sign-up.
 
 ## Guides
 
