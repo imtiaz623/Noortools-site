@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var $ = NT.$, cfg = NT.cfg(); if (!cfg) return;
-  var root = $('eng'), C = cfg.cols, KEY = 'tbl.' + cfg.key, rows = NT.store.get(KEY, []) || [], edit = -1, sortCol = cfg.sort || null, sortDir = 1, q = '';
+  var root = $('eng'), C = cfg.rank ? [{ id: '__rank', label: cfg.rank.label || 'Rank', type: 'calc' }].concat(cfg.cols) : cfg.cols, KEY = 'tbl.' + cfg.key, rows = NT.store.get(KEY, []) || [], edit = -1, sortCol = cfg.sort || null, sortDir = cfg.sortDesc ? -1 : 1, q = '';
   NT.profilePanel(root);
   var inputs = C.filter(function (c) { return c.type !== 'calc'; });
   var form = document.createElement('div'); form.className = 'form-grid'; root.appendChild(form);
@@ -41,6 +41,7 @@
   function view() {
     var out = [], prev = null;
     rows.forEach(function (r, i) { var o = calcRow(r, prev); o.__i = i; prev = o; out.push(o); });
+    if (cfg.rank) out.forEach(function (o) { var v = +o[cfg.rank.col] || 0; o.__rank = 1 + out.filter(function (x) { return (+x[cfg.rank.col] || 0) > v; }).length; });
     if (q) { var w = q.toLowerCase().split(/\s+/); out = out.filter(function (o) { var t = C.map(function (c) { return o[c.id]; }).join(' ').toLowerCase(); return w.every(function (x) { return t.indexOf(x) > -1; }); }); }
     if (sortCol) { var c = C.filter(function (x) { return x.id === sortCol; })[0]; out.sort(function (a, b) { var x = a[sortCol], y = b[sortCol]; if (c && (c.type === 'number' || c.type === 'calc')) return ((+x || 0) - (+y || 0)) * sortDir; return String(x || '').localeCompare(String(y || '')) * sortDir; }); }
     return out;
@@ -72,7 +73,16 @@
     if (cfg.expiry) { var ex = 0, soon = 0; view().forEach(function (o) { var d = NT.days(o[cfg.expiry.col]); if (d < 0) ex++; else if (d <= (cfg.expiry.warn || 60)) soon++; }); s += '<span class="stat red">Expired: <strong>' + ex + '</strong></span><span class="stat amb">Expiring soon: <strong>' + soon + '</strong></span>'; }
     if (cfg.due) { var od = 0, tot = 0; view().forEach(function (o) { var paid = cfg.due.paid ? /paid|yes|done/i.test(o[cfg.due.paid]) : false; if (!paid && NT.days(o[cfg.due.col]) < 0) { od++; if (cfg.due.amt) tot += +o[cfg.due.amt] || 0; } }); s += '<span class="stat red">Overdue: <strong>' + od + '</strong></span>' + (cfg.due.amt ? '<span class="stat red">Overdue amount: <strong>' + NT.esc(NT.money(tot)) + '</strong></span>' : ''); }
     if (cfg.stats) cfg.stats.forEach(function (x) { var val = 0; try { val = new Function('rows', 'return (' + x.expr + ');')(v); } catch (e) { val = NaN; } s += '<span class="stat">' + NT.esc(x.label) + ': <strong>' + NT.esc(x.fmt === 'money' ? NT.money(val) : (isFinite(val) ? Number(val).toLocaleString('en-US', { maximumFractionDigits: 2 }) : '–')) + '</strong></span>'; });
-    stats.innerHTML = s; $('t-n').textContent = q ? v.length + ' of ' + rows.length + ' shown' : '';
+    stats.innerHTML = s; if (cfg.summary) wrap.insertAdjacentHTML('beforeend', summary(v)); $('t-n').textContent = q ? v.length + ' of ' + rows.length + ' shown' : '';
+  }
+  function summary(v) {
+    var S = cfg.summary, g = {}, order = [], by = C.filter(function (c) { return c.id === S.by; })[0];
+    v.forEach(function (o) { var k = String(o[S.by] || '(blank)').trim() || '(blank)'; if (!g[k]) { g[k] = { n: 0 }; order.push(k); } g[k].n++; (S.sum || []).forEach(function (c) { g[k][c] = (g[k][c] || 0) + (+o[c] || 0); }); (S.min || []).forEach(function (c) { var x = +o[c]; if (x === x && o[c] !== '') g[k]['min_' + c] = g[k]['min_' + c] == null ? x : Math.min(g[k]['min_' + c], x); }); });
+    if (!order.length) return ''; order.sort();
+    var col = function (id) { return C.filter(function (c) { return c.id === id; })[0] || {}; };
+    var h = '<h3 style="margin:18px 0 8px">' + NT.esc(S.title || 'Summary') + '</h3><div class="tbl-scroll"><table class="tbl"><thead><tr><th>' + NT.esc(by ? by.label : S.by) + '</th><th>Records</th>' + (S.sum || []).map(function (c) { return '<th>' + NT.esc(col(c).label || c) + ' (total)</th>'; }).join('') + (S.min || []).map(function (c) { return '<th>Lowest ' + NT.esc(col(c).label || c) + '</th>'; }).join('') + '</tr></thead><tbody>';
+    order.forEach(function (k) { h += '<tr><td data-l="' + NT.esc(by ? by.label : S.by) + '">' + NT.esc(k) + '</td><td data-l="Records">' + g[k].n + '</td>' + (S.sum || []).map(function (c) { return '<td data-l="' + NT.esc(col(c).label || c) + '">' + cell(col(c), g[k][c]) + '</td>'; }).join('') + (S.min || []).map(function (c) { return '<td data-l="Lowest">' + (g[k]['min_' + c] != null ? cell(col(c), g[k]['min_' + c]) : '–') + '</td>'; }).join('') + '</tr>'; });
+    return h + '</tbody></table></div>';
   }
   function save() { if (!NT.store.set(KEY, rows)) NT.say(st, 'warn', 'Could not save in this browser (storage may be full or blocked). Download the CSV to keep your records.'); }
   function el(id) { return $('t-' + id); }
